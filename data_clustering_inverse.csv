@@ -1,0 +1,1111 @@
+TransactionAmount,TransactionType,Location,Channel,CustomerAge,CustomerOccupation,TransactionDuration,LoginAttempts,AccountBalance,DayOfYear,Target
+14.089999999999975,Debit,San Diego,ATM,70.0,Doctor,81.0,1.0,5112.21,309.0,0
+376.24,Debit,Houston,ATM,68.0,Doctor,141.0,1.0,13758.91,309.0,2
+13.449999999999989,Credit,Atlanta,Online,45.0,Student,198.0,1.0,7429.4,309.0,1
+171.42,Credit,Indianapolis,Branch,67.0,Retired,291.0,1.0,2796.24,309.0,2
+106.23000000000002,Credit,Detroit,Branch,51.0,Engineer,86.0,1.0,9095.14,309.0,1
+815.96,Debit,Nashville,ATM,55.0,Doctor,120.0,1.0,1021.8800000000006,309.0,3
+17.779999999999973,Credit,Albuquerque,Online,52.0,Engineer,59.0,1.0,7599.52,309.0,1
+18.680000000000007,Credit,Albuquerque,Branch,59.0,Retired,106.0,1.0,7948.37,309.0,1
+59.31999999999999,Debit,Los Angeles,Branch,71.0,Retired,38.0,1.0,5750.89,309.0,2
+7.490000000000009,Credit,Houston,Online,65.0,Retired,276.0,1.0,3634.67,309.0,2
+28.310000000000002,Credit,Miami,Online,59.0,Doctor,20.0,1.0,8334.47,309.0,3
+255.26,Credit,San Francisco,Branch,45.0,Doctor,50.0,1.0,14815.87,309.0,0
+124.75999999999999,Debit,Seattle,Branch,49.0,Engineer,45.0,1.0,5764.72,309.0,0
+335.63,Debit,Oklahoma City,Online,55.0,Retired,216.0,1.0,1019.3899999999999,309.0,3
+328.47,Debit,San Antonio,ATM,63.0,Retired,119.0,1.0,4323.66,309.0,0
+241.42,Credit,Charlotte,Online,57.0,Doctor,116.0,1.0,13357.02,309.0,1
+435.27,Debit,Chicago,Branch,74.0,Retired,90.0,1.0,4673.28,309.0,1
+425.34,Credit,Kansas City,Online,69.0,Retired,121.0,1.0,3907.54,309.0,2
+85.43,Debit,Virginia Beach,Branch,67.0,Doctor,145.0,1.0,14904.9,309.0,0
+104.63,Debit,Omaha,ATM,62.0,Retired,90.0,1.0,4477.78,309.0,3
+60.539999999999964,Credit,Columbus,Branch,57.0,Retired,52.0,1.0,3534.93,309.0,1
+292.56,Credit,Dallas,Branch,68.0,Retired,61.00000000000001,1.0,4638.37,309.0,1
+386.52,Debit,Indianapolis,Branch,48.0,Engineer,27.999999999999986,1.0,5630.61,309.0,2
+349.64,Debit,Las Vegas,Online,48.0,Engineer,226.0,1.0,6651.62,309.0,2
+601.4,Credit,Philadelphia,Branch,56.0,Engineer,104.0,1.0,8458.29,309.0,3
+5.769999999999982,Debit,Charlotte,Online,50.0,Doctor,124.0,1.0,13988.12,309.0,1
+298.42,Debit,Indianapolis,Branch,56.0,Retired,225.0,1.0,3014.75,309.0,2
+117.28,Credit,Austin,Online,60.0,Engineer,16.0,1.0,3665.77,309.0,1
+24.769999999999982,Debit,Boston,ATM,62.0,Retired,55.0,1.0,5866.01,309.0,1
+174.25,Debit,Seattle,Online,50.0,Doctor,67.0,1.0,10528.34,309.0,0
+345.39,Credit,Phoenix,,58.0,Engineer,80.0,1.0,6451.96,309.0,3
+259.91,Debit,Denver,Online,49.0,Doctor,170.0,1.0,7176.86,309.0,1
+24.560000000000002,Debit,Mesa,Branch,64.0,Doctor,69.0,1.0,9869.93,309.0,3
+568.07,,Washington,ATM,48.0,Doctor,115.0,1.0,10556.81,309.0,0
+9.610000000000014,Credit,San Diego,Online,58.0,Doctor,179.0,1.0,12883.91,309.0,0
+716.93,Credit,Milwaukee,Online,60.0,Retired,34.0,1.0,4064.02,309.0,3
+508.68,Credit,Mesa,Branch,51.0,Engineer,127.0,1.0,7708.41,309.0,3
+25.360000000000014,Debit,Louisville,ATM,57.0,Engineer,78.0,1.0,201.03999999999996,309.0,2
+147.62,Debit,Charlotte,Branch,71.0,Retired,133.0,1.0,2115.8,309.0,1
+83.23999999999998,,Fort Worth,Branch,55.0,Doctor,164.0,1.0,1181.3100000000004,309.0,2
+306.9,Debit,Colorado Springs,Online,46.0,Engineer,51.0,1.0,9418.08,309.0,1
+114.98000000000002,Debit,Seattle,Online,59.0,Retired,80.0,1.0,6144.68,309.0,0
+143.03,Debit,San Antonio,ATM,63.0,Retired,147.0,1.0,7981.45,309.0,0
+254.37,Credit,Dallas,Online,51.0,Engineer,174.0,1.0,8849.26,309.0,1
+213.76,Credit,Dallas,ATM,78.0,Retired,282.0,1.0,3528.72,309.0,1
+2.5,Debit,San Diego,Online,47.0,Doctor,107.0,1.0,12145.27,309.0,0
+300.08,Credit,Austin,Online,68.0,Doctor,47.0,1.0,13546.75,309.0,1
+53.56999999999999,Debit,Houston,ATM,69.0,Retired,121.0,1.0,1651.33,309.0,2
+63.34,Credit,Detroit,Online,46.0,Doctor,165.0,1.0,11174.94,309.0,1
+5.0400000000000205,Debit,Washington,ATM,56.0,Retired,41.0,1.0,5558.36,309.0,0
+214.54,Credit,Detroit,Online,70.0,Doctor,247.0,1.0,11151.53,309.0,1
+598.81,Debit,Philadelphia,Branch,57.0,Doctor,158.0,1.0,1415.52,309.0,3
+302.45,Credit,San Antonio,Branch,78.0,Retired,40.0,1.0,5133.61,309.0,0
+208.04,Debit,Louisville,Online,47.0,Engineer,273.0,1.0,9344.98,309.0,2
+381.33,Debit,Albuquerque,ATM,56.0,Doctor,75.0,1.0,11835.35,309.0,1
+16.160000000000025,Debit,Milwaukee,ATM,50.0,Doctor,124.0,1.0,14401.17,309.0,3
+233.74,Credit,Oklahoma City,Online,66.0,Retired,17.0,1.0,1066.5900000000001,309.0,3
+415.5,Debit,Memphis,ATM,66.0,Doctor,141.0,1.0,10113.66,309.0,2
+265.76,Debit,Philadelphia,Online,54.0,Retired,92.0,1.0,4446.17,309.0,3
+69.4,Debit,Virginia Beach,Online,80.0,Retired,113.0,1.0,6452.77,309.0,0
+496.03,Debit,San Francisco,Branch,61.0,Doctor,265.0,1.0,12904.66,309.0,0
+803.37,Credit,Memphis,Branch,68.0,Doctor,129.0,1.0,12168.37,309.0,2
+28.529999999999973,Debit,Washington,Online,62.0,Doctor,99.0,1.0,8670.53,309.0,0
+139.53,Credit,Louisville,Online,53.0,Doctor,177.0,1.0,10098.86,309.0,2
+60.650000000000006,Credit,Tucson,Branch,56.0,Retired,53.0,1.0,1047.2799999999997,309.0,0
+74.86000000000001,Debit,Nashville,Branch,70.0,Doctor,125.0,1.0,6921.48,309.0,3
+126.20999999999998,Debit,Baltimore,Branch,75.0,Retired,268.0,1.0,5669.66,309.0,1
+119.18,Debit,Los Angeles,Branch,56.0,Retired,96.0,1.0,5516.5,309.0,2
+177.19,Debit,Chicago,Online,76.0,Retired,43.000000000000014,1.0,5343.3,309.0,1
+237.06,Debit,Phoenix,Online,71.0,Retired,46.0,1.0,1182.7699999999995,309.0,3
+34.170000000000016,Credit,Philadelphia,Online,54.0,Engineer,54.0,1.0,726.5500000000002,309.0,3
+453.54,Debit,Albuquerque,ATM,58.0,Doctor,82.0,1.0,12046.3,309.0,1
+300.47,Debit,Jacksonville,Branch,73.0,Retired,100.0,1.0,7885.64,309.0,2
+201.69,Debit,Las Vegas,ATM,59.0,Doctor,299.0,1.0,7328.52,309.0,2
+399.21,Debit,Portland,ATM,59.0,Engineer,109.0,1.0,3210.39,309.0,3
+630.36,Debit,Mesa,ATM,62.0,Retired,52.0,1.0,1363.65,309.0,3
+10.939999999999998,Credit,Philadelphia,ATM,60.0,Engineer,245.0,1.0,1241.9899999999998,309.0,3
+226.37,,Louisville,Branch,49.0,Doctor,141.0,1.0,9840.04,309.0,2
+488.54,Debit,Jacksonville,Branch,52.0,Engineer,132.0,1.0,7486.63,309.0,2
+3.3000000000000114,Credit,Los Angeles,Branch,50.0,Doctor,131.0,1.0,11385.37,309.0,2
+199.39,,Colorado Springs,Branch,69.0,Retired,165.0,1.0,7264.79,309.0,1
+20.360000000000014,Debit,Tucson,Branch,62.0,Retired,75.0,1.0,2762.48,309.0,0
+113.64000000000001,Debit,Detroit,Online,45.0,Retired,32.0,1.0,6675.03,309.0,1
+493.11,Debit,Colorado Springs,Branch,53.0,Retired,236.0,1.0,7432.99,309.0,1
+313.82,Debit,Tucson,Branch,59.0,Engineer,151.0,1.0,7261.59,309.0,0
+140.98,Debit,Memphis,Branch,60.0,Engineer,100.0,1.0,8127.48,309.0,2
+288.04,Debit,Denver,ATM,68.0,Retired,63.0,1.0,1748.02,309.0,1
+485.54,Debit,Houston,ATM,46.0,Engineer,143.0,1.0,6371.51,309.0,2
+521.15,Debit,Kansas City,ATM,54.0,Doctor,214.0,1.0,9442.47,309.0,2
+304.93,Debit,Portland,ATM,65.0,Doctor,158.0,1.0,13531.22,309.0,3
+694.2,Debit,Milwaukee,ATM,61.0,Retired,72.0,1.0,1389.37,309.0,3
+116.86000000000001,Debit,Louisville,ATM,55.0,Engineer,171.0,1.0,6706.56,309.0,2
+361.27,Debit,Omaha,ATM,63.0,Doctor,180.0,1.0,7945.57,309.0,3
+485.51,Credit,Milwaukee,Online,76.0,Retired,37.0,1.0,3074.45,309.0,3
+547.87,Debit,Columbus,ATM,64.0,Retired,131.0,1.0,6155.76,309.0,1
+506.24,Debit,Chicago,ATM,58.0,Engineer,64.0,1.0,230.09000000000015,309.0,1
+486.59,Debit,Indianapolis,Branch,57.0,Retired,119.0,1.0,2513.56,309.0,2
+52.01000000000002,Debit,Mesa,ATM,48.0,Doctor,85.0,1.0,1120.8799999999997,309.0,3
+217.5,Credit,Denver,Branch,46.0,Engineer,35.0,1.0,3057.4,309.0,1
+91.48000000000002,Debit,Fort Worth,ATM,51.0,Doctor,141.0,1.0,14942.78,309.0,2
+54.03,Credit,Milwaukee,ATM,56.0,Retired,161.0,1.0,6736.3,309.0,3
+736.73,Debit,Memphis,Branch,48.0,Engineer,10.0,1.0,3313.07,309.0,2
+368.91,,Virginia Beach,Branch,54.0,Doctor,13.999999999999986,1.0,829.71,309.0,0
+33.06,Credit,Fort Worth,Online,53.0,Retired,170.0,1.0,1540.87,309.0,2
+78.32999999999998,Credit,Memphis,Online,56.0,Engineer,189.0,1.0,7255.33,309.0,2
+40.65999999999997,Debit,Louisville,Branch,59.0,Retired,156.0,1.0,1153.8400000000001,309.0,2
+97.22,Credit,Atlanta,Branch,77.0,Retired,55.0,1.0,6647.73,309.0,1
+842.01,Credit,Virginia Beach,Online,53.0,Doctor,185.0,1.0,509.4499999999998,309.0,0
+73.55000000000001,Debit,Atlanta,ATM,51.0,Engineer,158.0,1.0,2812.06,309.0,1
+760.53,Debit,Phoenix,Online,57.0,Engineer,118.0,1.0,6179.91,309.0,3
+273.08,Credit,Houston,Branch,45.0,Engineer,134.0,1.0,6609.3,309.0,2
+371.69,Debit,San Francisco,Branch,67.0,Retired,143.0,1.0,3484.32,309.0,0
+186.6,Debit,,Online,58.0,Doctor,13.0,1.0,1508.7200000000003,309.0,0
+434.58,Debit,Memphis,ATM,59.0,Doctor,215.0,1.0,12648.32,309.0,2
+312.88,Credit,Portland,Branch,54.0,Engineer,44.0,1.0,233.21000000000004,309.0,3
+23.30000000000001,Debit,Los Angeles,ATM,59.0,Engineer,161.0,1.0,6711.15,309.0,2
+512.81,Debit,Sacramento,Branch,79.0,Retired,30.0,1.0,6994.34,309.0,0
+97.98000000000002,Debit,Denver,Branch,72.0,Retired,18.0,1.0,7460.33,309.0,1
+196.08,Debit,San Francisco,Online,61.0,Retired,98.0,1.0,4233.82,309.0,0
+386.68,Debit,New York,Branch,46.0,Doctor,128.0,1.0,6863.06,309.0,3
+167.14,Debit,Denver,Online,76.0,Retired,20.0,1.0,3877.73,309.0,1
+345.22,Debit,Fresno,Branch,69.0,Retired,253.0,1.0,4046.58,309.0,2
+74.85,Debit,Raleigh,ATM,72.0,Retired,117.0,1.0,2409.73,309.0,0
+671.73,Debit,Washington,Branch,58.0,Engineer,54.0,1.0,5211.88,309.0,0
+255.04,Debit,Seattle,ATM,45.0,Engineer,152.0,1.0,6217.86,309.0,0
+11.920000000000016,Debit,San Diego,,53.0,Doctor,52.0,1.0,14611.9,309.0,0
+47.420000000000016,Debit,San Diego,ATM,64.0,Doctor,27.999999999999986,1.0,8253.52,309.0,0
+35.99000000000001,Debit,Miami,Branch,63.0,Retired,129.0,1.0,4489.79,309.0,3
+443.79,Debit,Las Vegas,ATM,53.0,Retired,87.0,1.0,3133.85,309.0,2
+365.14,Debit,Dallas,Online,68.0,Retired,57.0,1.0,5894.09,309.0,1
+20.54000000000002,Debit,Fort Worth,Branch,51.0,Engineer,72.0,1.0,5327.03,309.0,2
+34.74000000000001,Debit,San Francisco,ATM,56.0,Retired,24.0,1.0,6827.57,309.0,0
+211.18,Debit,Washington,ATM,73.0,Retired,90.0,1.0,4069.17,309.0,0
+211.36,Credit,Fort Worth,Branch,51.0,Engineer,286.0,1.0,7943.47,309.0,2
+378.85,Debit,Virginia Beach,Branch,78.0,Retired,126.0,1.0,2300.53,309.0,0
+415.88,Debit,San Diego,Branch,70.0,Doctor,170.0,1.0,10008.33,309.0,0
+100.66,Debit,Dallas,Branch,50.0,Doctor,144.0,1.0,14473.33,309.0,1
+321.15,Debit,Los Angeles,Branch,46.0,Doctor,179.0,1.0,7005.05,309.0,2
+301.85,Debit,Columbus,Online,54.0,Engineer,25.0,1.0,6586.19,309.0,1
+29.339999999999975,Debit,Louisville,Online,65.0,Retired,30.0,1.0,3944.82,309.0,2
+179.43,Debit,Oklahoma City,ATM,58.0,Retired,244.0,1.0,2626.63,309.0,3
+36.70999999999998,Debit,Jacksonville,Branch,48.0,Doctor,55.0,1.0,6459.38,309.0,2
+138.12,Credit,Los Angeles,Branch,53.0,Doctor,281.0,1.0,1649.69,309.0,2
+354.4,Debit,Chicago,ATM,74.0,Retired,128.0,1.0,7358.65,309.0,1
+22.629999999999995,Debit,Kansas City,Online,53.0,Engineer,112.0,1.0,4438.03,309.0,2
+118.76999999999998,Debit,Atlanta,Branch,55.0,Engineer,123.0,1.0,2104.82,309.0,1
+98.53,Debit,Denver,Branch,69.0,Retired,166.0,1.0,3564.8,309.0,1
+138.95000000000002,Debit,Washington,Online,71.0,Retired,30.0,1.0,6752.92,309.0,0
+23.70999999999998,Debit,Atlanta,Branch,58.0,Doctor,164.0,1.0,10788.89,309.0,1
+26.060000000000002,Debit,San Diego,ATM,65.0,Doctor,283.0,1.0,12893.63,309.0,0
+703.89,Debit,San Antonio,Online,46.0,Engineer,62.0,1.0,3583.67,309.0,0
+26.55000000000001,Debit,Houston,ATM,77.0,Retired,228.0,1.0,3085.38,309.0,2
+308.42,Debit,Nashville,Branch,75.0,Retired,39.0,1.0,5427.81,309.0,3
+11.180000000000007,Debit,Miami,ATM,53.0,Engineer,144.0,1.0,7467.3,309.0,3
+166.13,Debit,Omaha,ATM,68.0,Doctor,227.0,1.0,11822.53,309.0,3
+466.85,Debit,Austin,Branch,56.0,Retired,165.0,1.0,5422.53,309.0,1
+788.84,Debit,Phoenix,Online,58.0,Retired,231.0,1.0,1913.73,309.0,3
+525.28,Debit,Colorado Springs,ATM,69.0,Retired,134.0,1.0,4693.6,309.0,1
+632.69,Debit,Denver,ATM,80.0,Retired,76.0,1.0,4363.74,309.0,1
+124.35,Debit,Oklahoma City,ATM,72.0,Retired,90.0,1.0,3319.76,309.0,3
+43.849999999999994,Debit,Fresno,ATM,62.0,Retired,122.0,1.0,4356.98,309.0,2
+168.53,Debit,San Francisco,ATM,71.0,Retired,112.0,1.0,5962.58,309.0,0
+643.22,Debit,Atlanta,ATM,64.0,Doctor,93.0,1.0,1035.8600000000001,309.0,1
+295.5,Debit,Mesa,ATM,59.0,Retired,36.0,1.0,6280.66,309.0,3
+180.24,Debit,Phoenix,Branch,58.0,Engineer,144.0,1.0,8431.23,309.0,3
+96.54000000000002,Debit,New York,Branch,58.0,Retired,95.0,1.0,7182.22,309.0,3
+79.35,Debit,Los Angeles,Online,67.0,Retired,70.0,1.0,1692.15,309.0,2
+74.42000000000002,Debit,El Paso,Online,49.0,Engineer,68.0,1.0,6264.21,309.0,2
+39.65999999999997,Debit,Virginia Beach,Branch,52.0,Engineer,169.0,1.0,8497.34,309.0,0
+123.85,Debit,Las Vegas,Online,56.0,Engineer,244.0,1.0,3959.62,309.0,2
+222.39,Debit,Virginia Beach,Online,49.0,Engineer,73.0,1.0,3117.39,309.0,0
+131.46,Debit,Charlotte,Branch,67.0,Retired,258.0,1.0,6642.33,309.0,1
+202.86,Credit,Memphis,Branch,61.0,Doctor,149.0,1.0,7642.25,309.0,2
+507.25,Debit,Washington,Branch,45.0,Retired,143.0,1.0,5331.57,309.0,0
+364.42,Debit,Colorado Springs,ATM,51.0,Engineer,146.0,1.0,8119.73,309.0,1
+195.12,Debit,Louisville,ATM,46.0,Doctor,144.0,1.0,6101.15,309.0,2
+230.61,Debit,Raleigh,Branch,80.0,Retired,204.0,1.0,2561.42,309.0,0
+739.28,Credit,Tucson,Branch,58.0,Doctor,47.0,1.0,11905.64,309.0,0
+390.35,Credit,Omaha,ATM,64.0,Doctor,61.00000000000001,1.0,7095.88,309.0,3
+242.03,Debit,Dallas,Online,58.0,Engineer,124.0,1.0,4382.73,309.0,1
+193.54,Debit,Oklahoma City,Branch,80.0,Retired,267.0,1.0,2929.51,309.0,3
+775.23,Credit,Albuquerque,Online,59.0,Doctor,38.0,1.0,5977.59,309.0,1
+266.57,Debit,El Paso,ATM,72.0,Retired,100.0,1.0,7676.92,309.0,2
+153.4,Debit,Mesa,ATM,45.0,Engineer,144.0,1.0,4657.7,309.0,3
+119.11000000000001,Debit,Detroit,ATM,57.0,Engineer,131.0,1.0,7998.25,309.0,1
+107.4,Debit,Virginia Beach,Online,58.0,Doctor,32.0,1.0,344.0699999999997,309.0,0
+115.92000000000002,Debit,Raleigh,ATM,53.0,Retired,57.0,1.0,3897.17,309.0,0
+438.04,Debit,Philadelphia,ATM,67.0,Retired,247.0,1.0,5358.95,309.0,3
+100.51999999999998,Debit,Las Vegas,ATM,50.0,Engineer,110.0,1.0,453.3900000000003,309.0,2
+85.35,Debit,Washington,ATM,66.0,Retired,166.0,1.0,2173.76,309.0,0
+778.49,Credit,Omaha,Online,75.0,Retired,107.0,1.0,7713.67,309.0,3
+232.79,Credit,Indianapolis,Branch,55.0,Retired,145.0,1.0,2661.3,309.0,2
+293.97,Debit,Phoenix,Branch,68.0,Retired,153.0,1.0,7371.85,309.0,3
+50.170000000000016,Credit,Sacramento,ATM,77.0,Retired,35.0,1.0,7752.14,309.0,0
+54.610000000000014,Debit,Milwaukee,ATM,58.0,Engineer,160.0,1.0,7135.64,309.0,3
+107.47,Debit,Austin,Online,67.0,Retired,144.0,1.0,7517.5,309.0,1
+219.63,Debit,Charlotte,ATM,48.0,Doctor,44.0,1.0,8013.63,309.0,1
+188.7,Debit,New York,Branch,45.0,Retired,123.0,1.0,5077.06,309.0,3
+93.51999999999998,Debit,Philadelphia,Online,51.0,Engineer,97.0,1.0,2791.2,309.0,3
+275.92,Credit,Nashville,Branch,62.0,Retired,107.0,1.0,1777.38,309.0,3
+376.79,Debit,Milwaukee,Branch,68.0,Retired,265.0,1.0,7749.14,309.0,3
+8.980000000000018,Debit,Detroit,Online,66.0,,56.0,1.0,4516.76,309.0,1
+697.32,Debit,Atlanta,Online,68.0,Retired,91.0,1.0,2016.02,309.0,1
+71.94999999999999,Credit,,Online,59.0,Engineer,53.0,1.0,9267.32,309.0,0
+7.5,Debit,Dallas,Online,63.0,Retired,36.0,1.0,6485.78,309.0,1
+206.46,Debit,Virginia Beach,ATM,65.0,Retired,279.0,1.0,3984.38,309.0,0
+423.11,Debit,Columbus,ATM,60.0,Engineer,47.0,1.0,412.77999999999975,309.0,1
+35.84000000000003,Credit,Colorado Springs,Online,54.0,Retired,172.0,1.0,4795.65,309.0,1
+22.45999999999998,Debit,New York,Online,54.0,Retired,78.0,1.0,6631.5,309.0,3
+319.27,Credit,Omaha,Online,54.0,Retired,59.0,1.0,5504.01,309.0,3
+348.7,Credit,Fresno,Branch,69.0,Retired,149.0,1.0,2445.58,309.0,2
+366.21,Debit,Oklahoma City,ATM,62.0,Doctor,181.0,1.0,10862.99,309.0,3
+99.11000000000001,Debit,Philadelphia,Online,55.0,Retired,12.0,1.0,5414.87,309.0,3
+539.35,Debit,Milwaukee,ATM,55.0,Retired,127.0,1.0,3919.44,309.0,3
+188.99,Debit,Oklahoma City,Branch,58.0,Engineer,92.0,1.0,7315.34,309.0,3
+308.68,Debit,Milwaukee,Online,53.0,Doctor,170.0,1.0,9992.36,309.0,3
+166.68,Debit,Mesa,ATM,57.0,Retired,139.0,1.0,5141.19,309.0,3
+0.9899999999999523,Debit,Los Angeles,ATM,45.0,Engineer,133.0,1.0,4317.85,309.0,2
+223.43,Debit,Dallas,Branch,77.0,Retired,178.0,1.0,7932.41,309.0,1
+659.95,Debit,Detroit,Online,60.0,Engineer,114.0,1.0,3927.69,309.0,1
+322.96,Credit,Philadelphia,Branch,76.0,Retired,168.0,1.0,2401.59,309.0,3
+157.97,Debit,Philadelphia,Branch,48.0,Doctor,140.0,1.0,5529.92,309.0,3
+254.77,Debit,Denver,Branch,57.0,Engineer,57.0,1.0,5994.87,309.0,1
+795.96,Debit,Raleigh,Online,65.0,Retired,119.0,1.0,5468.58,309.0,0
+37.56999999999999,Debit,El Paso,ATM,57.0,Retired,42.0,1.0,7739.54,309.0,2
+96.88999999999999,Debit,,ATM,59.0,,53.0,1.0,6044.93,309.0,0
+8.649999999999977,Debit,Las Vegas,Online,48.0,Doctor,273.0,1.0,10778.35,309.0,2
+539.81,Debit,San Francisco,Online,46.0,Engineer,177.0,1.0,2051.25,309.0,0
+363.53,Debit,Kansas City,ATM,63.0,Retired,142.0,1.0,1038.9099999999994,309.0,2
+64.9,Credit,Detroit,Branch,51.0,Retired,72.0,1.0,6854.61,309.0,1
+121.91,Debit,Chicago,Branch,60.0,Doctor,133.0,1.0,14510.8,309.0,1
+137.57,Debit,Louisville,Online,54.0,Engineer,70.0,1.0,5103.67,309.0,2
+534.62,Debit,Oklahoma City,Online,55.0,Doctor,45.0,1.0,13793.53,309.0,3
+463.92,Debit,Mesa,Online,50.0,Engineer,199.0,1.0,2403.39,309.0,3
+320.14,Debit,Milwaukee,Online,60.0,Retired,96.0,1.0,3075.97,309.0,3
+143.54,Debit,Philadelphia,ATM,71.0,Retired,80.0,1.0,6067.62,309.0,3
+42.55000000000004,Debit,Seattle,Branch,53.0,Engineer,29.000000000000014,1.0,7341.43,309.0,0
+227.22,Debit,El Paso,ATM,53.0,Doctor,220.0,1.0,832.8199999999997,309.0,2
+56.94,Credit,Charlotte,Online,76.0,,74.0,1.0,7004.63,309.0,1
+629.82,Debit,Colorado Springs,,68.0,Retired,159.0,1.0,6385.69,309.0,1
+457.09,Credit,Nashville,Online,55.0,Engineer,63.0,1.0,8570.82,309.0,3
+245.93,Debit,Fresno,Branch,54.0,Engineer,172.0,1.0,7986.63,309.0,2
+622.41,Debit,Indianapolis,ATM,64.0,Doctor,125.0,1.0,7322.01,309.0,2
+260.31,Debit,Austin,Branch,63.0,Doctor,113.0,1.0,10980.38,309.0,1
+27.069999999999993,Credit,Virginia Beach,Branch,80.0,Retired,39.0,1.0,3773.29,309.0,0
+119.88999999999999,Debit,Tucson,ATM,67.0,Doctor,60.0,1.0,6697.77,309.0,0
+319.85,Debit,Denver,ATM,60.0,Doctor,148.0,1.0,711.6599999999999,309.0,1
+350.14,Credit,Los Angeles,Online,75.0,Retired,38.0,1.0,2403.25,309.0,2
+163.94,Credit,Virginia Beach,Branch,52.0,Retired,73.0,1.0,5957.37,309.0,0
+121.43,Credit,Sacramento,Branch,52.0,Engineer,243.0,1.0,7365.28,309.0,0
+350.46,Debit,Nashville,Branch,51.0,Retired,165.0,1.0,5839.38,309.0,3
+33.45999999999998,Debit,Seattle,ATM,72.0,Retired,111.0,1.0,3641.07,309.0,0
+104.79000000000002,Debit,Denver,ATM,70.0,Doctor,223.0,1.0,1352.19,309.0,1
+332.0,Debit,Charlotte,ATM,69.0,Retired,17.0,1.0,5943.13,309.0,1
+118.1,Debit,Memphis,Online,54.0,Engineer,167.0,1.0,895.6599999999999,309.0,2
+84.59,Credit,Las Vegas,Branch,67.0,Doctor,10.0,1.0,5669.1,309.0,2
+80.43,Debit,Columbus,Branch,59.0,Retired,157.0,1.0,5987.67,309.0,1
+54.25,Debit,Virginia Beach,Online,68.0,Doctor,37.0,1.0,14783.33,309.0,0
+10.649999999999977,Debit,Louisville,Online,54.0,Doctor,161.0,1.0,13240.72,309.0,2
+158.02,Debit,New York,ATM,49.0,Engineer,120.0,1.0,9374.24,309.0,3
+830.01,Credit,Chicago,Online,66.0,Retired,96.0,1.0,4253.18,309.0,1
+435.5,Debit,Oklahoma City,ATM,55.0,,112.0,1.0,6981.03,309.0,3
+110.49000000000004,Debit,Raleigh,Online,57.0,Doctor,48.0,1.0,10483.93,309.0,0
+635.4000000000001,Debit,Denver,ATM,47.0,Doctor,106.0,1.0,1238.1099999999997,309.0,1
+7.310000000000002,Debit,Las Vegas,Branch,78.0,Retired,282.0,1.0,5757.67,309.0,2
+424.7,Credit,Miami,Online,56.0,Retired,178.0,1.0,6239.89,309.0,3
+35.73000000000002,Debit,Miami,Branch,65.0,Doctor,87.0,1.0,9073.17,309.0,3
+3.4399999999999977,Debit,Fort Worth,ATM,78.0,Retired,108.0,1.0,7561.33,309.0,2
+139.03,Credit,Los Angeles,Online,50.0,Engineer,81.0,1.0,2276.57,309.0,2
+171.11,Debit,San Francisco,ATM,57.0,Retired,171.0,1.0,6324.09,309.0,0
+408.46,Debit,Raleigh,Branch,64.0,Retired,27.999999999999986,1.0,3140.79,309.0,0
+580.71,Debit,Philadelphia,ATM,53.0,Engineer,95.0,1.0,5670.0,309.0,3
+821.54,Credit,Atlanta,Branch,79.0,Retired,36.0,1.0,4040.32,309.0,1
+22.810000000000002,Debit,New York,Online,62.0,Retired,75.0,1.0,3634.76,309.0,3
+374.61,Credit,Mesa,Online,75.0,Retired,37.0,1.0,1389.71,309.0,3
+339.35,Credit,Boston,ATM,78.0,Retired,70.0,1.0,5002.7,309.0,1
+135.57,Credit,Boston,Branch,51.0,Doctor,116.0,1.0,11351.64,309.0,1
+100.99000000000001,Debit,New York,ATM,68.0,Doctor,114.0,1.0,8865.27,309.0,3
+320.55,Debit,Milwaukee,Online,50.0,Engineer,118.0,1.0,438.75,309.0,3
+71.53000000000003,Credit,Jacksonville,Branch,68.0,Retired,39.0,1.0,2393.73,309.0,2
+467.13,Credit,Kansas City,Branch,54.0,Retired,45.0,1.0,3914.84,309.0,2
+56.889999999999986,Credit,Houston,Branch,59.0,Engineer,56.0,1.0,3034.67,309.0,2
+73.87999999999997,Debit,Los Angeles,Branch,53.0,Retired,131.0,1.0,4055.55,309.0,2
+391.96,Debit,,ATM,64.0,Retired,79.0,1.0,2174.16,309.0,0
+156.26,Credit,Virginia Beach,Branch,46.0,Engineer,160.0,1.0,7854.1,309.0,0
+427.0,Credit,Oklahoma City,Branch,49.0,Engineer,163.0,1.0,8253.65,309.0,3
+326.29,Debit,Denver,Online,56.0,Engineer,179.0,1.0,8171.26,309.0,1
+504.63,Debit,Portland,Online,60.0,Engineer,168.0,1.0,3806.16,309.0,3
+820.15,Debit,Kansas City,Branch,47.0,Doctor,181.0,1.0,8802.97,309.0,2
+8.370000000000005,Debit,Colorado Springs,ATM,63.0,Retired,135.0,1.0,1106.3399999999997,309.0,1
+197.49,Credit,Fresno,Online,53.0,Retired,30.0,1.0,5005.33,309.0,2
+637.97,Debit,New York,Branch,58.0,Retired,90.0,1.0,7949.03,309.0,3
+432.1,Debit,San Francisco,ATM,49.0,Engineer,240.0,1.0,2114.3,309.0,0
+642.68,Debit,Fresno,Branch,50.0,Doctor,94.0,1.0,8461.46,309.0,2
+78.44,Credit,San Jose,Online,52.0,Retired,292.0,1.0,6870.84,309.0,0
+139.72,Debit,Memphis,Branch,49.0,Engineer,201.0,1.0,5058.83,309.0,2
+578.49,Debit,Nashville,Branch,59.0,Retired,180.0,1.0,6475.13,309.0,3
+77.03,Debit,Fresno,ATM,67.0,Doctor,259.0,1.0,11310.27,309.0,2
+22.589999999999975,Debit,Seattle,ATM,62.0,Retired,45.0,1.0,3988.75,309.0,0
+568.76,Debit,Baltimore,ATM,51.0,Retired,155.0,1.0,7484.32,309.0,1
+105.94,Debit,Oklahoma City,Branch,51.0,Engineer,207.0,1.0,5963.1,309.0,3
+261.69,Debit,Philadelphia,ATM,53.0,Retired,84.0,1.0,5126.65,309.0,3
+211.1,Debit,Miami,Branch,57.0,Retired,136.0,1.0,7059.77,309.0,3
+21.49000000000001,Debit,Denver,ATM,58.0,Doctor,240.0,1.0,11991.24,309.0,1
+321.86,Debit,San Antonio,ATM,63.0,Doctor,167.0,1.0,12626.49,309.0,0
+12.110000000000014,Debit,Jacksonville,,75.0,Retired,127.0,1.0,1730.2799999999997,309.0,2
+313.65,Credit,Chicago,Branch,55.0,Retired,173.0,1.0,1886.3599999999997,309.0,1
+115.31999999999996,Debit,Denver,Branch,53.0,Retired,113.0,1.0,5929.08,309.0,1
+1.8699999999999477,Debit,Washington,ATM,65.0,Retired,147.0,1.0,7287.94,309.0,0
+78.92000000000002,Credit,Jacksonville,Online,59.0,Engineer,95.0,1.0,5624.86,309.0,2
+28.730000000000018,Debit,Kansas City,ATM,53.0,Engineer,185.0,1.0,2712.96,309.0,2
+409.61,Debit,Kansas City,Branch,65.0,Doctor,89.0,1.0,11698.15,309.0,2
+72.75,Debit,Phoenix,ATM,64.0,Doctor,15.0,1.0,12042.79,309.0,3
+729.38,Debit,Los Angeles,ATM,68.0,Doctor,90.0,1.0,9127.65,309.0,2
+121.70999999999998,Debit,Chicago,ATM,52.0,Retired,140.0,1.0,5878.89,309.0,1
+321.93,Debit,Nashville,ATM,45.0,Engineer,12.0,1.0,4392.73,309.0,3
+388.65,Debit,Oklahoma City,ATM,76.0,Retired,43.000000000000014,1.0,7896.85,309.0,3
+46.75,Debit,Colorado Springs,Branch,67.0,Retired,150.0,1.0,2840.43,309.0,1
+348.64,Debit,San Jose,Online,57.0,Retired,128.0,1.0,3274.96,309.0,0
+319.17,Debit,Tucson,Online,73.0,Retired,81.0,1.0,6501.56,309.0,0
+248.95,Credit,San Francisco,Branch,65.0,Retired,29.000000000000014,1.0,3059.79,309.0,0
+333.78,Debit,San Diego,ATM,60.0,Retired,98.0,1.0,6810.94,309.0,0
+332.59,Debit,San Antonio,Online,55.0,Retired,143.0,1.0,1457.0699999999997,309.0,0
+319.27,Debit,San Antonio,ATM,50.0,Doctor,150.0,1.0,10269.78,309.0,0
+820.62,Credit,Fresno,Branch,61.0,Doctor,158.0,1.0,6024.8,309.0,2
+474.77,Credit,Indianapolis,Online,56.0,Engineer,50.0,1.0,2158.59,309.0,2
+79.80000000000001,Debit,Fort Worth,ATM,73.0,Retired,76.0,1.0,6372.58,309.0,2
+46.24000000000001,Debit,San Diego,Branch,57.0,Engineer,52.0,1.0,2569.56,309.0,0
+327.8,Debit,San Francisco,ATM,61.0,Doctor,54.0,1.0,10585.48,309.0,0
+445.79,Debit,Las Vegas,ATM,52.0,Doctor,161.0,1.0,717.9899999999998,309.0,2
+55.889999999999986,Debit,Fresno,Online,72.0,Retired,150.0,1.0,3689.65,309.0,2
+101.19,Credit,Denver,Online,64.0,Doctor,75.0,1.0,14389.45,309.0,1
+61.97,Debit,Phoenix,ATM,74.0,Retired,95.0,1.0,7014.69,309.0,3
+27.20999999999998,Debit,San Jose,ATM,79.0,Retired,102.0,1.0,3520.61,309.0,0
+173.74,Debit,Houston,Online,80.0,Retired,64.0,1.0,4913.42,309.0,2
+88.4,Debit,Fort Worth,Online,46.0,Engineer,174.0,1.0,2567.53,309.0,2
+567.92,Debit,Columbus,Online,53.0,Retired,13.999999999999986,1.0,3779.47,309.0,1
+138.11,Credit,Phoenix,Online,68.0,Retired,104.0,1.0,4177.65,309.0,3
+101.42000000000002,Debit,Atlanta,Online,66.0,Retired,146.0,1.0,6530.59,309.0,1
+265.94,Debit,Boston,Online,54.0,Engineer,132.0,1.0,6781.3,309.0,1
+316.37,Debit,Colorado Springs,ATM,53.0,Engineer,86.0,1.0,4671.69,309.0,1
+262.06,Debit,Oklahoma City,Branch,63.0,Doctor,118.0,1.0,13587.52,309.0,3
+64.5,Debit,Denver,ATM,74.0,Retired,230.0,1.0,1351.2399999999998,309.0,1
+175.94,Debit,Indianapolis,ATM,57.0,Retired,89.0,1.0,3728.04,309.0,2
+199.47,Debit,Detroit,Online,57.0,Doctor,142.0,1.0,6067.44,309.0,1
+51.06999999999999,Debit,Dallas,Branch,63.0,Retired,133.0,1.0,4292.16,309.0,1
+435.86,Debit,Jacksonville,ATM,56.0,Retired,134.0,1.0,3801.82,309.0,2
+74.73000000000002,Credit,Jacksonville,Branch,64.0,Retired,162.0,1.0,6353.22,309.0,2
+362.27,Debit,Jacksonville,ATM,80.0,Retired,47.0,1.0,6003.59,309.0,2
+560.15,Credit,Memphis,Online,50.0,Engineer,92.0,1.0,817.8299999999999,309.0,2
+80.23999999999998,Credit,New York,Branch,53.0,Doctor,58.0,1.0,8012.81,309.0,3
+8.649999999999977,Debit,Mesa,ATM,68.0,Retired,198.0,1.0,4201.22,309.0,3
+161.63,Debit,San Jose,Online,46.0,Doctor,276.0,1.0,9286.37,309.0,0
+542.75,Credit,Nashville,Branch,70.0,Retired,63.0,1.0,2224.08,309.0,3
+317.47,Credit,Sacramento,Online,67.0,Doctor,16.0,1.0,14639.28,309.0,0
+280.99,Debit,Houston,Branch,45.0,Engineer,29.000000000000014,1.0,9733.59,309.0,2
+372.41,Debit,San Diego,ATM,55.0,Retired,143.0,1.0,3233.87,309.0,0
+383.69,Debit,Colorado Springs,Online,54.0,Engineer,285.0,1.0,8371.11,309.0,1
+247.17,Credit,Chicago,Branch,65.0,Retired,149.0,1.0,2611.64,309.0,1
+4.149999999999977,Credit,Omaha,Branch,60.0,Retired,119.0,1.0,6017.36,309.0,3
+524.6,Debit,El Paso,Branch,58.0,Doctor,76.0,1.0,13017.7,309.0,2
+70.03000000000003,Debit,Nashville,Branch,63.0,Retired,49.0,1.0,7330.31,309.0,3
+124.84,Debit,Louisville,Online,52.0,Retired,79.0,1.0,6711.78,309.0,2
+324.04,Debit,Virginia Beach,ATM,54.0,Retired,30.0,1.0,2248.06,309.0,0
+39.69,Debit,Austin,Online,70.0,Retired,163.0,1.0,3524.68,309.0,1
+157.7,Credit,Omaha,Branch,58.0,,46.0,1.0,8332.58,309.0,3
+16.730000000000018,Debit,,Online,79.0,Retired,165.0,1.0,7591.13,309.0,0
+474.05,Debit,San Jose,ATM,57.0,Retired,214.0,1.0,1484.31,309.0,0
+637.75,Debit,Dallas,Branch,79.0,Retired,152.0,1.0,4202.92,309.0,1
+153.59,Credit,Portland,Branch,66.0,Retired,174.0,1.0,4813.12,309.0,3
+793.13,Debit,Memphis,Online,68.0,Doctor,76.0,1.0,13389.16,309.0,2
+224.19,Debit,Houston,ATM,52.0,Doctor,93.0,1.0,8475.47,309.0,2
+163.46,Credit,Baltimore,Branch,63.0,Retired,111.0,1.0,6953.8,309.0,1
+112.94,Credit,San Antonio,Online,73.0,Retired,31.0,1.0,3807.84,309.0,0
+329.14,Debit,Sacramento,Branch,55.0,Doctor,13.999999999999986,1.0,12033.92,309.0,0
+154.24,Debit,Mesa,ATM,61.0,Retired,82.0,1.0,6109.55,309.0,3
+267.55,Debit,Charlotte,Online,46.0,Engineer,40.0,1.0,4330.04,309.0,1
+164.51,Debit,Louisville,Branch,78.0,Retired,110.0,1.0,3553.69,309.0,2
+758.12,Debit,San Francisco,ATM,69.0,Retired,90.0,1.0,6164.65,309.0,0
+583.92,Debit,Kansas City,Online,55.0,Engineer,139.0,1.0,6364.14,309.0,2
+204.06,Debit,Washington,Online,77.0,Retired,159.0,1.0,4351.83,309.0,0
+53.51000000000002,Debit,New York,Online,56.0,Retired,165.0,1.0,5773.5,309.0,3
+52.94999999999999,Credit,Charlotte,Online,68.0,,13.999999999999986,1.0,6335.58,309.0,1
+120.17000000000002,Debit,Portland,ATM,49.0,Doctor,105.0,1.0,5403.79,309.0,3
+119.00999999999999,Debit,Philadelphia,ATM,45.0,Doctor,87.0,1.0,9798.26,309.0,3
+858.88,Debit,Jacksonville,Online,60.0,Engineer,227.0,1.0,7015.46,309.0,2
+61.37000000000003,Debit,Columbus,Branch,75.0,Retired,164.0,1.0,4294.44,309.0,1
+103.07999999999998,Credit,Milwaukee,Branch,49.0,Engineer,150.0,1.0,9251.38,309.0,3
+1.2099999999999795,Debit,Atlanta,Branch,55.0,Retired,196.0,1.0,7542.74,309.0,1
+60.96000000000001,Debit,Colorado Springs,ATM,52.0,Retired,238.0,1.0,6189.24,309.0,1
+64.21000000000001,Debit,Omaha,ATM,51.0,Doctor,37.0,1.0,12540.18,309.0,3
+523.02,Debit,Jacksonville,Online,53.0,Retired,83.0,1.0,4586.11,309.0,2
+50.25999999999999,Debit,Las Vegas,Branch,65.0,Retired,164.0,1.0,1519.38,309.0,2
+79.75999999999999,Debit,Kansas City,Online,68.0,Doctor,115.0,1.0,10278.75,309.0,2
+72.68,Debit,Seattle,Online,69.0,Retired,44.0,1.0,6216.77,309.0,0
+354.76,Debit,Detroit,Branch,51.0,Doctor,279.0,1.0,10141.92,309.0,1
+233.74,Debit,Boston,Online,72.0,Retired,142.0,1.0,4749.54,309.0,1
+213.4,Credit,Fort Worth,Branch,73.0,Retired,100.0,1.0,2012.2399999999998,309.0,2
+254.21,Debit,Phoenix,ATM,48.0,Engineer,46.0,1.0,2487.2,309.0,3
+330.61,Credit,Nashville,Branch,64.0,Retired,113.0,1.0,2525.25,309.0,3
+21.149999999999977,Debit,Columbus,Branch,70.0,Retired,180.0,1.0,3466.74,309.0,1
+757.1,Debit,Atlanta,Branch,65.0,Doctor,203.0,1.0,10553.23,309.0,1
+288.77,Debit,Los Angeles,,55.0,Engineer,110.0,1.0,8836.51,309.0,2
+214.73,Credit,Los Angeles,ATM,46.0,Doctor,26.0,1.0,5368.42,309.0,2
+25.379999999999995,Debit,Louisville,Branch,57.0,Engineer,66.0,1.0,8616.05,309.0,2
+446.39,Debit,Houston,ATM,63.0,Retired,77.0,1.0,7863.6,309.0,2
+179.76,Debit,Philadelphia,Online,78.0,Retired,81.0,1.0,5909.52,309.0,3
+273.92,Debit,Portland,Branch,79.0,Retired,109.0,1.0,4543.56,309.0,3
+148.84999999999997,Debit,Mesa,ATM,57.0,Doctor,25.0,1.0,7802.36,309.0,3
+391.66,Debit,,Branch,50.0,Engineer,103.0,1.0,2406.31,309.0,0
+199.02,Debit,Houston,ATM,61.0,Retired,269.0,1.0,4658.89,309.0,2
+104.23000000000002,Credit,Louisville,Online,63.0,Retired,108.0,1.0,5009.29,309.0,2
+9.100000000000023,Credit,,Online,52.0,Retired,63.0,1.0,2791.45,309.0,0
+21.410000000000025,Debit,Louisville,Online,57.0,Doctor,99.0,1.0,658.9099999999999,309.0,2
+388.1,Credit,Los Angeles,Online,73.0,Retired,40.0,1.0,3022.12,309.0,2
+194.37,Debit,Milwaukee,ATM,66.0,Doctor,161.0,1.0,14395.88,309.0,3
+19.589999999999975,Debit,Charlotte,Branch,64.0,Retired,122.0,1.0,1061.69,309.0,1
+314.54,Credit,Virginia Beach,Branch,58.0,Engineer,228.0,1.0,9923.45,309.0,0
+466.64,Debit,Las Vegas,ATM,58.0,Doctor,11.0,1.0,10915.11,309.0,2
+472.48,Debit,New York,Branch,55.0,Engineer,87.0,1.0,7128.82,309.0,3
+67.15,Debit,Indianapolis,Online,59.0,Doctor,13.999999999999986,1.0,9028.49,309.0,2
+102.67000000000002,Debit,Albuquerque,Branch,79.0,Retired,119.0,1.0,4656.94,309.0,1
+453.49,Debit,Seattle,Branch,66.0,Doctor,147.0,1.0,6366.43,309.0,0
+111.25999999999999,Debit,Boston,ATM,66.0,Doctor,43.000000000000014,1.0,14350.11,309.0,1
+121.17000000000002,Debit,Phoenix,ATM,68.0,Doctor,158.0,1.0,12990.77,309.0,3
+213.28,Debit,Mesa,Branch,51.0,Retired,94.0,1.0,4835.91,309.0,3
+187.88,Debit,Nashville,ATM,60.0,Engineer,180.0,1.0,2154.58,309.0,3
+83.79000000000002,Debit,Nashville,ATM,57.0,Engineer,47.0,1.0,5061.3,309.0,3
+212.14,Debit,Austin,Branch,72.0,Retired,105.0,1.0,7225.06,309.0,1
+99.16,Debit,San Francisco,Online,79.0,Retired,202.0,1.0,2607.58,309.0,0
+839.33,Credit,Louisville,Branch,60.0,Doctor,86.0,1.0,11538.97,309.0,2
+50.28999999999999,Credit,Raleigh,Online,58.0,Doctor,64.0,1.0,7604.9,309.0,0
+135.85,Debit,Fresno,Online,57.0,Retired,269.0,1.0,1480.3900000000003,309.0,2
+368.53,Debit,Raleigh,Branch,68.0,Doctor,34.0,1.0,13696.31,309.0,0
+17.94999999999999,Credit,Sacramento,Branch,64.0,Doctor,135.0,1.0,12344.9,309.0,0
+16.730000000000018,Debit,Houston,Online,45.0,Engineer,48.0,1.0,2202.62,309.0,2
+476.63,Debit,Charlotte,ATM,79.0,Retired,115.0,1.0,4894.25,309.0,1
+353.68,Debit,Las Vegas,,70.0,Retired,145.0,1.0,6777.12,309.0,2
+297.15,Debit,Phoenix,Online,76.0,Retired,178.0,1.0,5449.37,309.0,3
+75.04000000000002,Debit,El Paso,ATM,49.0,Engineer,178.0,1.0,9648.6,309.0,2
+215.8,Credit,Jacksonville,Branch,51.0,Retired,66.0,1.0,3656.62,309.0,2
+285.18,Credit,Sacramento,Branch,55.0,Doctor,150.0,1.0,14847.97,309.0,0
+213.55,Debit,Boston,ATM,63.0,Doctor,15.0,1.0,5238.37,309.0,1
+463.11,Credit,Las Vegas,Branch,51.0,Doctor,159.0,1.0,10238.82,309.0,2
+150.03,Debit,Columbus,ATM,73.0,,176.0,1.0,7491.42,309.0,1
+309.56,Debit,Charlotte,Online,58.0,Doctor,147.0,1.0,972.04,309.0,1
+77.25,Debit,Virginia Beach,Branch,68.0,Doctor,157.0,1.0,14077.97,309.0,0
+146.92,Debit,Portland,ATM,64.0,Retired,272.0,1.0,3990.6,309.0,3
+184.97,Debit,Denver,Branch,58.0,Doctor,268.0,1.0,1156.67,309.0,1
+451.15,Debit,Colorado Springs,ATM,46.0,Engineer,175.0,1.0,1356.4700000000003,309.0,1
+353.69,Debit,San Jose,Online,45.0,Engineer,163.0,1.0,9500.79,309.0,0
+98.03,Debit,El Paso,Branch,54.0,Engineer,165.0,1.0,6323.45,309.0,2
+888.57,Debit,San Antonio,Online,62.0,Retired,102.0,1.0,7896.14,309.0,0
+36.56999999999999,Debit,Omaha,ATM,62.0,Retired,69.0,1.0,2583.07,309.0,3
+7.759999999999991,Credit,Las Vegas,Online,52.0,Retired,84.0,1.0,7393.11,309.0,2
+109.30000000000004,Debit,Fort Worth,Branch,56.0,Doctor,27.0,1.0,13510.11,309.0,2
+230.08,Debit,Austin,Online,79.0,Retired,124.0,1.0,4466.1,309.0,1
+361.92,Debit,Detroit,ATM,54.0,Retired,111.0,1.0,7474.31,309.0,1
+122.44999999999999,Debit,New York,Branch,46.0,Doctor,98.0,1.0,7255.49,309.0,3
+642.53,Debit,Mesa,ATM,65.0,Doctor,128.0,1.0,11417.91,309.0,3
+175.21,Credit,Mesa,ATM,69.0,Doctor,69.0,1.0,6039.04,309.0,3
+11.45999999999998,Debit,Chicago,Online,67.0,Retired,73.0,1.0,6628.75,309.0,1
+382.07,Credit,Omaha,Branch,62.0,Doctor,147.0,1.0,10156.09,309.0,3
+730.1,Credit,Chicago,Branch,77.0,Retired,93.0,1.0,6384.05,309.0,1
+85.31,Debit,Kansas City,ATM,62.0,Retired,27.0,1.0,6095.65,309.0,2
+130.4,Debit,Raleigh,Branch,45.0,Engineer,63.0,1.0,4381.24,309.0,0
+191.62,Debit,Jacksonville,Branch,63.0,Doctor,51.0,1.0,1981.67,309.0,2
+333.83,Debit,Fresno,ATM,63.0,Retired,135.0,1.0,1660.6599999999999,309.0,2
+100.26999999999998,Debit,Miami,Online,79.0,Retired,51.0,1.0,4309.9,309.0,3
+192.73,Debit,Milwaukee,Branch,71.0,Retired,157.0,1.0,2037.75,309.0,3
+11.569999999999993,Credit,New York,Branch,56.0,Retired,64.0,1.0,2061.61,309.0,3
+79.43,Debit,Dallas,ATM,74.0,Retired,72.0,1.0,6579.37,309.0,1
+386.97,Debit,Raleigh,Branch,58.0,Retired,137.0,1.0,1876.35,309.0,0
+256.05,Debit,Nashville,ATM,54.0,Retired,35.0,1.0,6910.18,309.0,3
+233.71,Debit,Louisville,Branch,63.0,Doctor,11.0,1.0,6095.5,309.0,2
+176.37,Debit,Boston,Branch,55.0,Retired,126.0,1.0,2420.86,309.0,1
+86.41,Debit,Fresno,ATM,75.0,Retired,125.0,1.0,3128.71,309.0,2
+21.569999999999993,Debit,San Francisco,ATM,54.0,Retired,71.0,1.0,7587.48,309.0,0
+299.42,Credit,San Jose,Branch,63.0,Retired,53.0,1.0,4735.41,309.0,0
+64.92000000000002,Debit,Atlanta,Branch,58.0,Engineer,236.0,1.0,5481.76,309.0,1
+3.8000000000000114,Debit,Charlotte,Online,65.0,Doctor,174.0,1.0,5766.96,309.0,1
+767.1399999999999,Credit,Mesa,Branch,62.0,Retired,38.0,1.0,4732.57,309.0,3
+391.08,Debit,Fresno,Online,56.0,,105.0,1.0,6885.16,309.0,2
+36.75999999999999,,Philadelphia,Online,65.0,Retired,108.0,1.0,1228.9300000000003,309.0,3
+122.35,,Atlanta,Branch,53.0,Retired,188.0,1.0,6472.5,309.0,1
+461.25,Credit,Sacramento,Online,54.0,Doctor,171.0,1.0,676.1000000000004,309.0,0
+61.77000000000001,Debit,Charlotte,Branch,56.0,Doctor,49.0,1.0,12352.2,309.0,1
+219.02,Credit,San Diego,Online,54.0,Engineer,68.0,1.0,7375.73,309.0,0
+47.599999999999994,Debit,Austin,Online,53.0,Engineer,115.0,1.0,1382.5100000000002,309.0,1
+592.82,Debit,Memphis,Online,74.0,Retired,248.0,1.0,7508.98,309.0,2
+185.71,Debit,Virginia Beach,Branch,48.0,Engineer,194.0,1.0,2679.91,309.0,0
+26.269999999999982,Credit,Portland,Online,45.0,Engineer,177.0,1.0,8853.93,309.0,3
+297.03,Debit,Austin,Online,61.0,Retired,151.0,1.0,1088.6199999999994,309.0,1
+99.51999999999998,Debit,San Diego,ATM,52.0,Engineer,127.0,1.0,3798.09,309.0,0
+139.69,Debit,Indianapolis,Online,52.0,Engineer,180.0,1.0,9567.94,309.0,2
+189.08,Debit,Miami,Branch,68.0,Doctor,238.0,1.0,10790.8,309.0,3
+151.82,Debit,Chicago,ATM,51.0,Retired,105.0,1.0,2197.12,309.0,1
+590.57,Debit,Milwaukee,ATM,79.0,,93.0,1.0,3224.6,309.0,3
+63.74000000000001,Debit,Chicago,Online,63.0,Retired,31.0,1.0,4336.4,309.0,1
+77.01999999999998,Credit,Miami,Online,59.0,,132.0,1.0,800.8299999999999,309.0,3
+501.15,Debit,Phoenix,Branch,47.0,Engineer,208.0,1.0,8821.84,309.0,3
+8.949999999999989,Debit,Oklahoma City,Online,76.0,Retired,102.0,1.0,3299.84,309.0,3
+149.4,Debit,Chicago,ATM,53.0,Retired,123.0,1.0,1035.2199999999998,309.0,1
+388.21,Credit,Columbus,Branch,53.0,Doctor,237.0,1.0,9724.49,309.0,1
+126.04000000000002,Credit,Charlotte,Branch,65.0,Retired,167.0,1.0,6041.69,309.0,1
+52.03999999999999,Credit,Colorado Springs,Branch,50.0,Doctor,31.0,1.0,8436.12,309.0,1
+389.7,Credit,Austin,Branch,62.0,Doctor,216.0,1.0,7125.15,309.0,1
+309.77,Credit,San Antonio,Online,67.0,Retired,137.0,1.0,4378.14,309.0,0
+487.32,Debit,Kansas City,Branch,52.0,Doctor,164.0,1.0,7707.96,309.0,2
+635.91,Credit,Jacksonville,Branch,46.0,Doctor,78.0,1.0,13267.09,309.0,2
+205.65,Debit,Houston,Branch,62.0,Retired,144.0,1.0,3582.16,309.0,2
+224.73,Debit,Miami,Branch,76.0,Retired,63.0,1.0,7551.89,309.0,3
+752.69,Credit,Dallas,ATM,65.0,Doctor,115.0,1.0,14489.69,309.0,1
+50.0,Credit,Jacksonville,ATM,53.0,Doctor,87.0,1.0,185.8699999999999,309.0,2
+83.15999999999997,Debit,Los Angeles,ATM,61.0,Retired,177.0,1.0,3065.87,309.0,2
+149.02,Credit,Fort Worth,Branch,46.0,Engineer,176.0,1.0,9379.72,309.0,2
+74.26999999999998,Credit,Memphis,Online,59.0,Doctor,148.0,1.0,13696.61,309.0,2
+876.57,Credit,Portland,ATM,62.0,Retired,118.0,1.0,3743.63,309.0,3
+7.949999999999989,Debit,Phoenix,ATM,79.0,Retired,65.0,1.0,5631.2,309.0,3
+270.92,Credit,Louisville,Branch,77.0,Retired,143.0,1.0,4574.43,309.0,2
+138.81999999999996,Debit,Fort Worth,Online,77.0,Retired,53.0,1.0,3100.2200000000003,309.0,2
+231.46,Credit,Miami,Branch,60.0,Engineer,83.0,1.0,4707.24,309.0,3
+292.08,Debit,Columbus,ATM,72.0,Retired,32.0,1.0,7950.48,309.0,1
+63.98000000000002,Debit,Baltimore,Online,54.0,Doctor,258.0,1.0,7954.12,309.0,1
+235.21,Debit,Boston,Branch,67.0,Doctor,74.0,1.0,5946.61,309.0,1
+201.73,Debit,Baltimore,Online,57.0,Engineer,78.0,1.0,6650.71,309.0,1
+18.410000000000025,Debit,Atlanta,Branch,53.0,Doctor,168.0,1.0,8287.54,309.0,1
+290.02,Debit,Milwaukee,Branch,55.0,Engineer,246.0,1.0,4746.71,309.0,3
+359.42,Debit,Baltimore,Branch,55.0,Doctor,30.0,1.0,1765.4499999999998,309.0,1
+3.8000000000000114,,Denver,Branch,67.0,Retired,140.0,1.0,6285.39,309.0,1
+31.810000000000002,Debit,Fort Worth,Online,51.0,Retired,149.0,1.0,1406.6,309.0,2
+476.03,Credit,Houston,Branch,77.0,Retired,99.0,1.0,5958.34,309.0,2
+51.150000000000006,Credit,Los Angeles,Branch,46.0,Engineer,199.0,1.0,8992.25,309.0,2
+50.75,Debit,Boston,ATM,62.0,Doctor,185.0,1.0,8271.47,309.0,1
+743.03,Debit,New York,ATM,50.0,Engineer,174.0,1.0,4111.38,309.0,3
+231.92,Debit,Indianapolis,ATM,66.0,Doctor,12.0,1.0,5715.08,309.0,2
+295.82,Credit,Chicago,Branch,47.0,Engineer,46.0,1.0,5897.73,309.0,1
+302.86,,Los Angeles,Online,55.0,Doctor,275.0,1.0,5239.24,309.0,2
+81.07999999999998,Debit,Omaha,ATM,58.0,Engineer,56.0,1.0,7788.91,309.0,3
+775.6,Credit,Mesa,Branch,79.0,Retired,158.0,1.0,3898.64,309.0,3
+38.370000000000005,Debit,San Antonio,ATM,63.0,Doctor,135.0,1.0,8647.04,309.0,0
+269.79,Debit,San Jose,ATM,52.0,Engineer,17.0,1.0,1292.1,309.0,0
+29.189999999999998,Credit,Nashville,Branch,58.0,Doctor,41.0,1.0,12059.85,309.0,3
+701.7,Credit,Seattle,Online,61.0,Retired,64.0,1.0,6643.24,309.0,0
+862.34,Debit,Kansas City,Branch,57.0,Doctor,72.0,1.0,9903.48,309.0,2
+168.11,Credit,New York,Online,51.0,Doctor,12.0,1.0,10652.13,309.0,3
+406.81,Debit,New York,Online,66.0,Retired,84.0,1.0,1968.3599999999997,309.0,3
+256.3,Debit,New York,Online,53.0,Retired,172.0,1.0,4203.05,309.0,3
+295.18,Credit,Dallas,Branch,66.0,Doctor,31.0,1.0,12961.53,309.0,1
+18.45999999999998,Debit,Charlotte,Branch,68.0,Retired,213.0,1.0,6381.6,309.0,1
+54.5,Credit,Philadelphia,Branch,57.0,Retired,147.0,1.0,1715.2200000000003,309.0,3
+886.19,Debit,Colorado Springs,Branch,61.0,Retired,69.0,1.0,7904.24,309.0,1
+440.03,Debit,San Jose,Online,49.0,Engineer,88.0,1.0,1490.44,309.0,0
+6.029999999999973,Debit,Chicago,Branch,76.0,Retired,70.0,1.0,3290.72,309.0,1
+189.76999999999998,Debit,Raleigh,Branch,58.0,Engineer,24.0,1.0,6570.36,309.0,0
+73.19,Debit,Atlanta,Branch,76.0,Retired,213.0,1.0,2264.98,309.0,1
+188.13,Credit,Jacksonville,Online,75.0,Retired,198.0,1.0,5029.87,309.0,2
+30.519999999999982,Debit,Jacksonville,Branch,62.0,Doctor,122.0,1.0,12327.74,309.0,2
+170.24,Debit,San Francisco,Branch,62.0,Retired,133.0,1.0,5172.99,309.0,0
+56.620000000000005,Debit,Austin,Branch,54.0,Doctor,121.0,1.0,8981.1,309.0,1
+21.269999999999982,Credit,Indianapolis,Online,62.0,Retired,114.0,1.0,7392.79,309.0,2
+155.51,Debit,Raleigh,ATM,68.0,Doctor,15.0,1.0,5360.19,309.0,0
+135.14999999999998,Debit,Colorado Springs,Online,72.0,Retired,50.0,1.0,5878.14,309.0,1
+39.48000000000002,Debit,Omaha,ATM,56.0,Retired,38.0,1.0,5889.51,309.0,3
+19.110000000000014,Credit,Colorado Springs,Online,45.0,Engineer,160.0,1.0,8478.46,309.0,1
+190.17,Debit,Baltimore,ATM,49.0,Doctor,265.0,1.0,12893.85,309.0,1
+91.38,Debit,Jacksonville,ATM,45.0,Retired,179.0,1.0,2402.58,309.0,2
+206.63,Credit,Oklahoma City,Online,59.0,Retired,128.0,1.0,7626.53,309.0,3
+93.22,Debit,Charlotte,Online,52.0,Retired,52.0,1.0,1014.6300000000001,309.0,1
+836.45,Debit,Virginia Beach,Online,61.0,Retired,63.0,1.0,1731.8900000000003,309.0,0
+189.45,Credit,Boston,Branch,53.0,Doctor,62.0,1.0,12578.75,309.0,1
+91.84,Credit,Mesa,Branch,67.0,Retired,80.0,1.0,1712.4099999999999,309.0,3
+609.52,Debit,Washington,ATM,78.0,Retired,169.0,1.0,3485.03,309.0,0
+859.3,Credit,Colorado Springs,Branch,78.0,Retired,68.0,1.0,1146.7799999999997,309.0,1
+100.00999999999999,Debit,Philadelphia,ATM,50.0,Doctor,63.0,1.0,6393.12,309.0,3
+111.07999999999996,Debit,Chicago,Online,70.0,Doctor,83.0,1.0,7037.34,309.0,1
+333.97,Debit,Fresno,Branch,52.0,Doctor,45.0,1.0,5237.36,309.0,2
+710.43,Debit,San Diego,Online,67.0,Retired,115.0,1.0,5625.55,309.0,0
+101.51999999999998,Debit,Tucson,ATM,49.0,Engineer,98.0,1.0,2018.9,309.0,0
+162.65,Debit,New York,ATM,59.0,Engineer,147.0,1.0,9500.95,309.0,3
+10.519999999999982,Debit,Kansas City,ATM,55.0,Retired,30.0,1.0,2472.99,309.0,2
+490.76,Debit,Columbus,Online,66.0,Retired,156.0,1.0,6414.11,309.0,1
+224.28,Debit,Chicago,Online,64.0,Retired,68.0,1.0,5767.51,309.0,1
+608.79,Debit,Fort Worth,Online,55.0,Engineer,157.0,1.0,2991.17,309.0,2
+203.34,Debit,Phoenix,ATM,60.0,Doctor,66.0,1.0,13586.99,309.0,3
+60.110000000000014,Credit,Albuquerque,Branch,61.0,Retired,122.0,1.0,7235.87,309.0,1
+393.92,Debit,Memphis,Branch,72.0,Retired,47.0,1.0,7318.64,309.0,2
+557.41,Credit,Washington,Online,80.0,Retired,49.0,1.0,2968.75,309.0,0
+289.05,Debit,New York,ATM,75.0,Retired,116.0,1.0,5683.49,309.0,3
+335.5,Debit,Sacramento,ATM,63.0,Retired,47.0,1.0,6445.4,309.0,0
+520.86,Credit,Sacramento,Online,51.0,Engineer,66.0,1.0,9200.74,309.0,0
+31.69999999999999,Credit,Raleigh,ATM,48.0,Doctor,121.0,1.0,743.8999999999996,309.0,0
+203.12,Debit,San Jose,ATM,56.0,Retired,181.0,1.0,1562.3900000000003,309.0,0
+315.94,Credit,Raleigh,Branch,49.0,Doctor,172.0,1.0,7719.71,309.0,0
+210.77,Debit,Mesa,ATM,71.0,Retired,161.0,1.0,5396.65,309.0,3
+406.65,Debit,Mesa,ATM,57.0,Doctor,107.0,1.0,12995.7,309.0,3
+7.860000000000014,Credit,Sacramento,Branch,76.0,Retired,91.0,1.0,3621.98,309.0,0
+54.849999999999994,Credit,San Francisco,Branch,58.0,Retired,40.0,1.0,2727.45,309.0,0
+91.32,Debit,Milwaukee,Branch,58.0,Engineer,77.0,1.0,2618.1,309.0,3
+49.620000000000005,Debit,Portland,ATM,55.0,Engineer,111.0,1.0,3841.42,309.0,3
+512.95,Debit,Columbus,Branch,57.0,Engineer,143.0,1.0,9584.52,309.0,1
+356.56,Debit,New York,Online,47.0,Engineer,52.0,1.0,2485.73,309.0,3
+278.23,Debit,Fresno,Online,48.0,Engineer,83.0,1.0,8300.54,309.0,2
+116.88,Debit,Memphis,ATM,45.0,Doctor,263.0,1.0,7717.34,309.0,2
+77.53,Debit,Louisville,Branch,54.0,Retired,55.0,1.0,5158.6,309.0,2
+421.74,Debit,San Jose,Online,67.0,Doctor,103.0,1.0,12031.14,309.0,0
+313.69,Debit,Oklahoma City,Branch,73.0,Retired,152.0,1.0,7093.68,309.0,3
+508.73,Debit,Chicago,Branch,59.0,Retired,89.0,1.0,7640.57,309.0,1
+23.00999999999999,Debit,Las Vegas,Branch,63.0,Retired,166.0,1.0,5958.75,309.0,2
+301.56,Debit,Seattle,Branch,49.0,Doctor,118.0,1.0,10389.6,309.0,0
+17.670000000000016,Debit,San Diego,Online,63.0,Doctor,91.0,1.0,1048.1800000000007,309.0,0
+305.27,Debit,Las Vegas,Online,68.0,Doctor,147.0,1.0,12958.65,309.0,2
+66.00999999999999,Debit,Milwaukee,Online,49.0,,179.0,1.0,3475.99,309.0,3
+275.2,Debit,New York,Online,54.0,Engineer,81.0,1.0,1230.12,309.0,3
+469.13,Credit,San Antonio,ATM,54.0,Doctor,139.0,1.0,1265.2799999999997,309.0,0
+102.81000000000003,Debit,Seattle,Branch,76.0,Retired,47.0,1.0,3228.87,309.0,0
+68.28,Debit,Boston,Online,56.0,Engineer,293.0,1.0,3213.16,309.0,1
+33.64999999999998,Credit,New York,Online,63.0,Doctor,146.0,1.0,12719.93,309.0,3
+362.68,Credit,Miami,ATM,63.0,Retired,137.0,1.0,2040.77,309.0,3
+18.560000000000002,Credit,Memphis,Branch,49.0,Engineer,161.0,1.0,4230.37,309.0,2
+109.47999999999999,Debit,Baltimore,Online,45.0,Retired,93.0,1.0,7372.47,309.0,1
+335.48,Debit,Oklahoma City,Branch,45.0,Engineer,155.0,1.0,3023.16,309.0,3
+360.02,Debit,Dallas,Online,68.0,Retired,68.0,1.0,6400.59,309.0,1
+567.71,Debit,Memphis,Online,63.0,Doctor,80.0,1.0,13884.24,309.0,2
+83.43,Debit,New York,Online,56.0,Retired,109.0,1.0,1870.1599999999999,309.0,3
+195.54,Debit,Omaha,Online,60.0,Retired,255.0,1.0,2794.66,309.0,3
+101.23000000000002,Debit,Colorado Springs,Online,45.0,Engineer,87.0,1.0,6169.71,309.0,1
+692.55,Debit,Charlotte,Branch,53.0,Retired,109.0,1.0,2451.56,309.0,1
+365.48,Credit,Seattle,Online,76.0,Retired,216.0,1.0,7147.4,309.0,0
+452.8,Debit,Los Angeles,Branch,80.0,Retired,151.0,1.0,4840.67,309.0,2
+645.04,Debit,Memphis,Branch,70.0,Retired,78.0,1.0,7361.47,309.0,2
+169.28,Debit,Philadelphia,Branch,45.0,Doctor,114.0,1.0,5128.44,309.0,3
+88.42000000000002,Debit,El Paso,ATM,62.0,Doctor,91.0,1.0,12381.45,309.0,2
+39.24000000000001,Debit,Dallas,ATM,77.0,Retired,106.0,1.0,6462.41,309.0,1
+78.76999999999998,Credit,Las Vegas,ATM,48.0,Engineer,50.0,1.0,6470.57,309.0,2
+26.5,Debit,Indianapolis,Online,48.0,Engineer,179.0,1.0,4854.83,309.0,2
+83.62,Debit,Raleigh,ATM,48.0,Doctor,146.0,1.0,12652.22,309.0,0
+142.78,Debit,San Diego,Branch,68.0,Doctor,150.0,1.0,11705.88,309.0,0
+774.48,Debit,Louisville,Branch,61.0,Doctor,31.0,1.0,11613.58,309.0,2
+377.97,Debit,Miami,Online,72.0,Retired,160.0,1.0,2457.1,309.0,3
+114.1,Debit,Boston,Branch,69.0,Retired,148.0,1.0,5882.12,309.0,1
+11.300000000000011,Credit,Louisville,Online,55.0,Retired,41.0,1.0,1938.9899999999998,309.0,2
+95.5,Debit,Omaha,Online,57.0,Retired,17.0,1.0,4079.09,309.0,3
+272.97,Debit,Boston,Online,68.0,Retired,174.0,1.0,7811.31,309.0,1
+29.939999999999998,Debit,San Francisco,ATM,58.0,Doctor,243.0,1.0,10915.54,309.0,0
+820.46,Credit,Fort Worth,Online,53.0,Engineer,243.0,1.0,5621.86,309.0,2
+153.07,Debit,Detroit,ATM,56.0,Engineer,116.0,1.0,8873.43,309.0,1
+384.41,Debit,Jacksonville,ATM,60.0,Engineer,65.0,1.0,7831.56,309.0,2
+235.42,Debit,Phoenix,Branch,51.0,Retired,175.0,1.0,6173.23,309.0,3
+114.23000000000002,Debit,Dallas,ATM,56.0,Doctor,64.0,1.0,9523.72,309.0,1
+366.93,Debit,Houston,Online,66.0,Retired,33.0,1.0,6697.79,309.0,2
+112.27000000000001,Debit,Seattle,Branch,58.0,Doctor,102.0,1.0,7369.89,309.0,0
+561.58,Debit,Sacramento,Online,65.0,Doctor,23.0,1.0,11748.86,309.0,0
+256.66,Credit,Raleigh,Online,54.0,Retired,137.0,1.0,1794.5,309.0,0
+166.55,Credit,Houston,Branch,59.0,Doctor,99.0,1.0,12970.21,309.0,2
+276.26,Debit,Louisville,Branch,56.0,Doctor,143.0,1.0,120.89000000000033,309.0,2
+35.45999999999998,Debit,Indianapolis,ATM,67.0,Doctor,164.0,1.0,5692.31,309.0,2
+38.139999999999986,Debit,Portland,Branch,50.0,Engineer,165.0,1.0,9879.87,309.0,3
+506.26,Credit,Baltimore,ATM,64.0,Retired,86.0,1.0,6266.65,309.0,1
+389.43,Credit,Austin,ATM,52.0,Engineer,151.0,1.0,6449.83,309.0,1
+25.579999999999984,Debit,Omaha,ATM,60.0,Engineer,166.0,1.0,6741.41,309.0,3
+46.22999999999999,Debit,Fresno,Online,77.0,Retired,282.0,1.0,5107.75,309.0,2
+33.629999999999995,Debit,Columbus,Online,63.0,Retired,76.0,1.0,4324.4,309.0,1
+64.57999999999998,Debit,El Paso,Branch,55.0,Retired,173.0,1.0,6292.29,309.0,2
+285.49,Credit,Charlotte,Branch,53.0,Doctor,109.0,1.0,6366.84,309.0,1
+308.8,Debit,Baltimore,ATM,53.0,Retired,41.0,1.0,3966.54,309.0,1
+135.35,Debit,Houston,Branch,45.0,Engineer,82.0,1.0,9983.36,309.0,2
+288.43,Debit,Phoenix,Branch,66.0,Retired,72.0,1.0,4577.09,309.0,3
+147.46,Credit,Albuquerque,Online,65.0,Doctor,205.0,1.0,7458.03,309.0,1
+736.53,Debit,Philadelphia,ATM,55.0,Engineer,120.0,1.0,9826.26,309.0,3
+213.42,Debit,Columbus,ATM,45.0,Engineer,17.0,1.0,3736.38,309.0,1
+91.23000000000005,,Boston,ATM,72.0,Retired,86.0,1.0,6385.12,309.0,1
+263.92,Credit,San Diego,Branch,57.0,Retired,233.0,1.0,4161.71,309.0,0
+77.49999999999997,Credit,Fort Worth,Online,51.0,Doctor,201.0,1.0,11079.77,309.0,2
+3.6499999999999773,Debit,Miami,Online,69.0,Doctor,146.0,1.0,10017.11,309.0,3
+64.30000000000001,Debit,Louisville,ATM,55.0,Retired,67.0,1.0,7530.3,309.0,2
+111.79000000000002,Debit,Jacksonville,Online,62.0,Doctor,49.0,1.0,10887.59,309.0,2
+613.7,Credit,Fort Worth,Branch,61.0,Retired,37.0,1.0,7307.11,309.0,2
+170.45,Debit,San Francisco,Branch,60.0,Engineer,199.0,1.0,2284.41,309.0,0
+20.05000000000001,Debit,Chicago,ATM,72.0,Retired,171.0,1.0,7145.67,309.0,1
+148.53999999999996,Credit,Columbus,Branch,71.0,Retired,107.0,1.0,5677.05,309.0,1
+100.38000000000002,Debit,Seattle,Branch,63.0,Doctor,49.0,1.0,10171.68,309.0,0
+137.23,Debit,Fresno,Branch,64.0,Doctor,63.0,1.0,13847.99,309.0,2
+870.3,Debit,San Jose,ATM,51.0,Retired,229.0,1.0,3688.98,309.0,0
+458.94,Debit,Detroit,Branch,52.0,Engineer,180.0,1.0,5619.95,309.0,1
+757.15,Debit,Raleigh,Online,53.0,Engineer,38.0,1.0,4702.86,309.0,0
+5.639999999999986,Debit,Boston,Online,45.0,Doctor,47.0,1.0,12703.24,309.0,1
+47.22999999999999,Credit,Memphis,Online,73.0,Retired,160.0,1.0,6659.81,309.0,2
+111.66,Credit,,Online,48.0,Engineer,140.0,1.0,5716.72,309.0,0
+250.01,Debit,Kansas City,ATM,62.0,Retired,88.0,1.0,1541.48,309.0,2
+554.15,Debit,Raleigh,ATM,49.0,Doctor,108.0,1.0,14817.22,309.0,0
+28.379999999999995,Debit,Sacramento,Branch,55.0,Doctor,98.0,1.0,173.69999999999982,309.0,0
+16.80000000000001,Debit,San Diego,ATM,49.0,Doctor,94.0,1.0,11847.07,309.0,0
+159.0,Debit,Las Vegas,ATM,49.0,Engineer,38.0,1.0,369.78999999999996,309.0,2
+56.31,Credit,Houston,Online,75.0,Retired,195.0,1.0,6396.08,309.0,2
+203.99,Debit,Philadelphia,Online,52.0,Retired,215.0,1.0,4840.31,309.0,3
+77.54000000000002,Debit,Phoenix,Online,67.0,Retired,73.0,1.0,4536.38,309.0,3
+137.48,Debit,Seattle,Branch,55.0,Doctor,47.0,1.0,14273.42,309.0,0
+37.579999999999984,Debit,Indianapolis,ATM,57.0,Doctor,182.0,1.0,259.4399999999996,309.0,2
+211.36,Debit,San Francisco,Branch,47.0,Engineer,194.0,1.0,4760.34,309.0,0
+23.24000000000001,Debit,Indianapolis,Branch,68.0,Doctor,129.0,1.0,13777.79,309.0,2
+70.87999999999997,Credit,Omaha,Branch,74.0,Retired,176.0,1.0,1794.65,309.0,3
+314.52,Debit,Memphis,ATM,80.0,Retired,229.0,1.0,7071.32,309.0,2
+181.81,Credit,Austin,Online,78.0,Retired,122.0,1.0,7525.73,309.0,1
+854.64,Debit,Fort Worth,Branch,56.0,Retired,118.0,1.0,2989.25,309.0,2
+261.19,Debit,Oklahoma City,ATM,64.0,Retired,52.0,1.0,7620.6,309.0,3
+220.68,Credit,Raleigh,Online,71.0,Retired,217.0,1.0,5549.2,309.0,0
+395.16,Debit,Milwaukee,Online,56.0,Retired,17.0,1.0,5340.73,309.0,3
+704.69,Debit,Las Vegas,Online,51.0,Retired,150.0,1.0,3267.84,309.0,2
+369.89,Debit,San Antonio,ATM,69.0,Retired,69.0,1.0,6941.47,309.0,0
+10.920000000000016,Debit,Jacksonville,ATM,67.0,Retired,268.0,1.0,7567.2,309.0,2
+109.43,Debit,Denver,,70.0,Retired,140.0,1.0,1983.65,309.0,1
+122.81,Debit,San Jose,Branch,52.0,Doctor,12.0,1.0,8450.84,309.0,0
+96.25,Debit,Houston,Online,61.0,Retired,171.0,1.0,7996.7,309.0,2
+142.55,Debit,Kansas City,Online,67.0,Doctor,97.0,1.0,1262.6800000000003,309.0,2
+24.860000000000014,Debit,Jacksonville,Branch,58.0,Engineer,292.0,1.0,2591.65,309.0,2
+103.07999999999998,Debit,San Francisco,Online,60.0,Doctor,109.0,1.0,12002.16,309.0,0
+116.26999999999998,Debit,Portland,Online,57.0,Engineer,94.0,1.0,8726.92,309.0,3
+34.74000000000001,Credit,Portland,Online,45.0,Retired,72.0,1.0,3736.57,309.0,3
+154.21,Debit,Miami,Online,46.0,Engineer,75.0,1.0,8045.77,309.0,3
+18.230000000000018,Debit,Nashville,ATM,56.0,Engineer,27.999999999999986,1.0,8422.2,309.0,3
+398.7,Debit,Albuquerque,ATM,47.0,Doctor,276.0,1.0,7987.74,309.0,1
+124.74000000000001,Debit,Los Angeles,ATM,49.0,Engineer,33.0,1.0,2987.97,309.0,2
+17.100000000000023,Debit,Albuquerque,ATM,53.0,Retired,101.0,1.0,1619.54,309.0,1
+125.0,Credit,Indianapolis,Online,49.0,Engineer,177.0,1.0,3215.76,309.0,2
+128.4,Debit,Tucson,ATM,69.0,Retired,31.0,1.0,2610.64,309.0,0
+320.93,Debit,Atlanta,Online,55.0,Engineer,178.0,1.0,9451.66,309.0,1
+1.4100000000000819,Debit,Sacramento,ATM,53.0,Retired,278.0,1.0,1244.17,309.0,0
+50.52000000000001,Debit,Los Angeles,Branch,54.0,Doctor,293.0,1.0,12815.24,309.0,2
+329.75,Debit,Sacramento,Online,56.0,Retired,211.0,1.0,6009.43,309.0,0
+99.25,Credit,Phoenix,Online,63.0,Retired,93.0,1.0,2570.34,309.0,3
+150.6,Debit,Miami,ATM,69.0,Retired,59.0,1.0,3240.14,309.0,3
+29.5,Debit,San Antonio,Online,73.0,Retired,129.0,1.0,1229.3199999999997,309.0,0
+54.34,Debit,Albuquerque,ATM,65.0,Doctor,46.0,1.0,8019.89,309.0,1
+18.25,Debit,Kansas City,ATM,53.0,Doctor,18.0,1.0,14328.29,309.0,2
+83.94999999999999,Debit,New York,Online,75.0,Retired,170.0,1.0,7413.18,309.0,3
+410.4,Credit,Virginia Beach,ATM,61.0,Retired,78.0,1.0,2563.91,309.0,0
+285.69,Debit,Miami,ATM,63.0,Retired,35.0,1.0,2552.54,309.0,3
+27.939999999999998,Debit,Atlanta,Branch,79.0,Retired,120.0,1.0,1893.44,309.0,1
+350.96,Debit,Tucson,ATM,63.0,Retired,167.0,1.0,5463.94,309.0,0
+46.120000000000005,Debit,Fresno,Branch,59.0,Doctor,30.0,1.0,8874.01,309.0,2
+27.25,Credit,Kansas City,Branch,63.0,Retired,92.0,1.0,5365.2,309.0,2
+331.66,Debit,Las Vegas,ATM,76.0,Retired,145.0,1.0,7216.3,309.0,2
+667.95,Credit,Oklahoma City,ATM,62.0,Doctor,253.0,1.0,13558.56,309.0,3
+49.84000000000003,Debit,Chicago,ATM,49.0,Doctor,146.0,1.0,7872.04,309.0,1
+556.04,Debit,Denver,ATM,72.0,Retired,27.0,1.0,5200.04,309.0,1
+41.129999999999995,Credit,Philadelphia,Branch,77.0,Retired,58.0,1.0,6067.54,309.0,3
+192.02000000000004,Credit,Indianapolis,Online,79.0,Retired,154.0,1.0,5169.07,309.0,2
+291.27,Debit,Detroit,Branch,77.0,Retired,121.0,1.0,6878.86,309.0,1
+25.769999999999982,Credit,San Diego,Online,45.0,Doctor,277.0,1.0,11749.77,309.0,0
+127.57,Debit,Nashville,ATM,52.0,Retired,75.0,1.0,6118.2,309.0,3
+392.05,Debit,Denver,ATM,60.0,Engineer,172.0,1.0,4383.69,309.0,1
+172.5,Debit,Columbus,Online,68.0,Doctor,31.0,1.0,6851.16,309.0,1
+152.34,Debit,Omaha,Branch,55.0,Doctor,115.0,1.0,6853.51,309.0,3
+111.55000000000004,Debit,Denver,ATM,46.0,Doctor,101.0,1.0,12221.17,309.0,1
+148.77,Debit,San Jose,Branch,67.0,Retired,175.0,1.0,2138.42,309.0,0
+14.079999999999984,Debit,,Branch,57.0,Retired,154.0,1.0,3908.65,309.0,0
+206.51,,Indianapolis,ATM,51.0,Retired,275.0,1.0,3921.74,309.0,2
+180.94,Debit,Raleigh,Branch,75.0,Retired,57.0,1.0,7659.99,309.0,0
+583.3,Credit,Nashville,Online,59.0,Engineer,142.0,1.0,5896.01,309.0,3
+100.68,Debit,Memphis,Online,63.0,Retired,139.0,1.0,1123.75,309.0,2
+589.64,Debit,Charlotte,Online,62.0,Retired,210.0,1.0,2039.4,309.0,1
+651.55,Debit,Phoenix,Online,72.0,Retired,82.0,1.0,2325.78,309.0,3
+304.75,Credit,Austin,Branch,78.0,Retired,125.0,1.0,1916.3400000000001,309.0,1
+201.53,Debit,Tucson,Online,68.0,Retired,287.0,1.0,2732.86,309.0,0
+16.269999999999982,Debit,Atlanta,ATM,57.0,Doctor,44.0,1.0,10971.32,309.0,1
+290.86,Debit,Louisville,Online,45.0,Doctor,36.0,1.0,14631.88,309.0,2
+252.93,Debit,Portland,ATM,75.0,Retired,222.0,1.0,2760.37,309.0,3
+58.69999999999999,Debit,New York,,67.0,Doctor,141.0,1.0,8937.35,309.0,3
+540.4,Debit,Houston,Branch,45.0,Doctor,272.0,1.0,425.77000000000044,309.0,2
+264.14,Debit,Baltimore,ATM,64.0,Doctor,125.0,1.0,8459.26,309.0,1
+248.15,Debit,Milwaukee,ATM,75.0,Retired,202.0,1.0,2649.23,309.0,3
+24.339999999999975,Debit,Raleigh,Branch,54.0,Engineer,110.0,1.0,6659.12,309.0,0
+428.61,Debit,Fort Worth,ATM,66.0,Doctor,62.0,1.0,11937.04,309.0,2
+165.8,Debit,Nashville,Online,60.0,Engineer,287.0,1.0,2064.76,309.0,3
+289.18,Debit,Baltimore,ATM,65.0,Retired,64.0,1.0,3139.75,309.0,1
+305.18,Debit,Chicago,Online,58.0,Retired,216.0,1.0,4474.2,309.0,1
+506.9,Credit,Houston,Branch,64.0,Doctor,56.0,1.0,11471.87,309.0,2
+91.89999999999998,Debit,Chicago,Online,77.0,Retired,125.0,1.0,1033.9400000000005,309.0,1
+373.99,Debit,Sacramento,ATM,60.0,Doctor,140.0,1.0,8590.5,309.0,0
+14.0,Debit,San Antonio,ATM,49.0,Engineer,173.0,1.0,7975.18,309.0,0
+192.97,Debit,Sacramento,ATM,59.0,Retired,140.0,1.0,3019.04,309.0,0
+1.82000000000005,Debit,San Francisco,Online,80.0,Retired,60.0,1.0,5571.39,309.0,0
+40.89999999999998,Debit,Charlotte,ATM,55.0,Doctor,37.0,1.0,1514.3400000000001,309.0,1
+78.91,Debit,Sacramento,Online,61.0,Doctor,157.0,1.0,1817.4300000000003,309.0,0
+486.61,Credit,Sacramento,ATM,48.0,Engineer,130.0,1.0,2006.69,309.0,0
+148.13,Debit,Phoenix,Branch,58.0,Retired,56.0,1.0,2189.38,309.0,3
+164.52,Debit,Dallas,ATM,61.0,Doctor,162.0,1.0,11036.74,309.0,1
+268.7,Debit,Milwaukee,ATM,53.0,Retired,63.0,1.0,2104.74,309.0,3
+637.34,Debit,Indianapolis,ATM,51.0,Retired,278.0,1.0,5183.5,309.0,2
+216.76,Credit,Omaha,Online,47.0,Engineer,138.0,1.0,643.6400000000003,309.0,3
+418.02,Debit,Los Angeles,ATM,46.0,Doctor,110.0,1.0,11011.86,309.0,2
+292.03,Credit,Memphis,ATM,46.0,Engineer,154.0,1.0,951.3299999999999,309.0,2
+251.4,Debit,Tucson,ATM,57.0,Retired,178.0,1.0,2561.67,309.0,0
+53.829999999999984,Debit,Baltimore,Branch,70.0,Retired,131.0,1.0,4580.59,309.0,1
+11.089999999999975,Debit,Charlotte,Branch,51.0,Engineer,95.0,1.0,2990.05,309.0,1
+37.81,Debit,,Branch,63.0,Retired,195.0,1.0,5208.98,309.0,0
+449.18,Debit,Denver,Online,67.0,Retired,50.0,1.0,1025.9900000000002,309.0,1
+21.399999999999977,Credit,,Online,48.0,Engineer,129.0,1.0,8551.6,309.0,0
+315.94,Debit,Omaha,ATM,78.0,Retired,93.0,1.0,4273.99,309.0,3
+223.76,Credit,Boston,Branch,74.0,Retired,110.0,1.0,4102.23,309.0,1
+17.420000000000016,Debit,Dallas,ATM,74.0,Retired,150.0,1.0,6851.31,309.0,1
+491.91,Debit,Milwaukee,Online,78.0,Retired,155.0,1.0,2421.94,309.0,3
+350.11,Credit,Raleigh,Online,74.0,Retired,178.0,1.0,4639.04,309.0,0
+613.21,Debit,Tucson,ATM,61.0,Retired,157.0,1.0,3279.12,309.0,0
+73.82999999999998,Debit,Las Vegas,Online,69.0,Doctor,69.0,1.0,6020.29,309.0,2
+67.32999999999998,Debit,Detroit,Online,59.0,Engineer,36.0,1.0,5925.98,309.0,1
+26.920000000000016,Debit,Indianapolis,ATM,62.0,Retired,43.000000000000014,1.0,1674.94,309.0,2
+18.30000000000001,Debit,Mesa,Online,48.0,Engineer,155.0,1.0,3733.52,309.0,3
+317.94,Debit,Los Angeles,ATM,54.0,Engineer,124.0,1.0,2996.51,309.0,2
+263.59,Debit,Dallas,Branch,71.0,Retired,16.0,1.0,6996.35,309.0,1
+36.09000000000003,Debit,Columbus,Branch,53.0,Doctor,167.0,1.0,12319.26,309.0,1
+91.77000000000001,Debit,Omaha,Branch,51.0,Doctor,174.0,1.0,9240.73,309.0,3
+137.81,Debit,Detroit,Branch,58.0,Engineer,44.0,1.0,2631.47,309.0,1
+256.34,Debit,Kansas City,Branch,69.0,Retired,99.0,1.0,7471.63,309.0,2
+118.1,Debit,Fort Worth,ATM,50.0,Engineer,50.0,1.0,7976.6,309.0,2
+137.86,Credit,Sacramento,Online,66.0,Doctor,120.0,1.0,8046.94,309.0,0
+813.78,Credit,Atlanta,ATM,54.0,Doctor,55.0,1.0,14935.5,309.0,1
+237.97,Debit,Columbus,ATM,69.0,Doctor,69.0,1.0,13486.15,309.0,1
+878.63,Debit,Columbus,ATM,60.0,Engineer,139.0,1.0,4954.37,309.0,1
+276.56,Debit,Austin,Branch,68.0,Doctor,15.0,1.0,8942.58,309.0,1
+8.75,Debit,Louisville,ATM,79.0,Retired,199.0,1.0,4044.62,309.0,2
+637.48,Debit,Colorado Springs,Online,65.0,Retired,207.0,1.0,4148.85,309.0,1
+103.15,Debit,San Diego,Branch,51.0,Doctor,179.0,1.0,11388.15,309.0,0
+505.6,Debit,Denver,Branch,52.0,Retired,183.0,1.0,5347.57,309.0,1
+371.86,Debit,Miami,ATM,46.0,Doctor,91.0,1.0,1329.4499999999998,309.0,3
+14.259999999999991,Debit,Virginia Beach,Branch,50.0,Engineer,37.0,1.0,2475.65,309.0,0
+73.00999999999999,Debit,Houston,ATM,56.0,Retired,101.0,1.0,2833.12,309.0,2
+201.5,Credit,Dallas,Online,61.0,Doctor,196.0,1.0,12148.32,309.0,1
+23.69999999999999,Debit,San Francisco,ATM,46.0,Doctor,32.0,1.0,7947.44,309.0,0
+49.59,Debit,Boston,Branch,48.0,Engineer,147.0,1.0,6037.03,309.0,1
+88.29000000000002,Credit,Houston,Online,50.0,Engineer,287.0,1.0,5245.93,309.0,2
+156.74,Debit,Oklahoma City,ATM,70.0,Retired,136.0,1.0,4004.35,309.0,3
+505.14,Debit,Portland,ATM,68.0,Retired,179.0,1.0,2525.47,309.0,3
+31.060000000000002,Debit,Kansas City,ATM,46.0,Doctor,61.00000000000001,1.0,11014.25,309.0,2
+7.610000000000014,Debit,Atlanta,ATM,50.0,Doctor,163.0,1.0,6275.0,309.0,1
+276.16,Credit,Portland,ATM,53.0,Retired,71.0,1.0,1733.3400000000001,309.0,3
+145.77,Debit,Memphis,ATM,68.0,Retired,237.0,1.0,5294.98,309.0,2
+558.86,Debit,Austin,ATM,60.0,Doctor,95.0,1.0,9844.32,309.0,1
+79.13999999999999,Credit,Portland,Online,57.0,Retired,22.0,1.0,2229.56,309.0,3
+203.76,Debit,Colorado Springs,Branch,55.0,Retired,37.0,1.0,6747.16,309.0,1
+750.95,Debit,Chicago,Branch,78.0,Retired,27.0,1.0,5134.37,309.0,1
+0.839999999999975,Debit,Austin,ATM,52.0,Engineer,31.0,1.0,2207.54,309.0,1
+257.18,Debit,Los Angeles,Online,67.0,Doctor,27.999999999999986,1.0,13336.15,309.0,2
+767.6600000000001,Debit,San Jose,ATM,63.0,Doctor,155.0,1.0,1801.69,309.0,0
+182.29,Debit,San Diego,Online,54.0,Doctor,123.0,1.0,522.3900000000003,309.0,0
+184.51,Credit,Portland,Online,54.0,Doctor,118.0,1.0,9381.64,309.0,3
+144.1,Debit,Chicago,Branch,57.0,Doctor,30.0,1.0,11523.64,309.0,1
+777.92,Debit,Austin,Branch,62.0,Doctor,97.0,1.0,7061.58,309.0,1
+406.33,Credit,Miami,Branch,59.0,Engineer,103.0,1.0,4298.34,309.0,3
+767.41,Debit,Fort Worth,ATM,56.0,Doctor,27.0,1.0,12799.34,309.0,2
+77.82999999999998,Credit,Kansas City,Branch,49.0,Engineer,146.0,1.0,2471.53,309.0,2
+868.05,Credit,San Diego,Online,49.0,Engineer,119.0,1.0,3931.03,309.0,0
+179.0,Debit,Houston,ATM,78.0,Retired,121.0,1.0,7310.88,309.0,2
+384.11,Debit,Fort Worth,ATM,58.0,Retired,12.0,1.0,7902.52,309.0,2
+227.61,Debit,Houston,Online,71.0,Retired,61.00000000000001,1.0,4405.28,309.0,2
+40.829999999999984,Debit,Indianapolis,ATM,48.0,Engineer,24.0,1.0,3944.12,309.0,2
+484.24,Debit,Raleigh,Branch,67.0,Doctor,77.0,1.0,8042.3,309.0,0
+199.09000000000003,Debit,Detroit,Online,70.0,Doctor,89.0,1.0,1658.52,309.0,1
+41.930000000000035,Debit,Fresno,ATM,48.0,Engineer,136.0,1.0,5081.26,309.0,2
+93.14000000000001,Debit,Memphis,Online,67.0,Retired,151.0,1.0,5473.82,309.0,2
+79.32999999999998,Credit,Las Vegas,Online,51.0,Doctor,109.0,1.0,14798.1,309.0,2
+242.17,Debit,Jacksonville,ATM,60.0,Doctor,147.0,1.0,883.7200000000003,309.0,2
+122.98000000000002,Debit,Jacksonville,Online,79.0,Retired,228.0,1.0,5055.99,309.0,2
+129.35,Debit,Las Vegas,ATM,52.0,Engineer,130.0,1.0,7166.88,309.0,2
+277.7,Debit,Nashville,Branch,58.0,Engineer,107.0,1.0,1423.1999999999998,309.0,3
+114.03000000000003,Debit,Portland,ATM,51.0,Doctor,172.0,1.0,13388.56,309.0,3
+31.189999999999998,Debit,Charlotte,ATM,52.0,Engineer,74.0,1.0,5545.96,309.0,1
+378.68,Debit,Fort Worth,ATM,60.0,Doctor,239.0,1.0,7627.04,309.0,2
+571.93,Debit,Washington,Online,52.0,Retired,119.0,1.0,4026.03,309.0,0
+26.310000000000002,Credit,Austin,Online,77.0,Retired,163.0,1.0,7095.76,309.0,1
+533.61,Debit,Mesa,Online,48.0,Engineer,115.0,1.0,3656.93,309.0,3
+428.62,Debit,Raleigh,Branch,55.0,Retired,72.0,1.0,3473.24,309.0,0
+361.22,Debit,Raleigh,ATM,64.0,Retired,167.0,1.0,7061.73,309.0,0
+135.27,Debit,Atlanta,ATM,48.0,Doctor,131.0,1.0,9410.51,309.0,1
+185.1,Debit,Albuquerque,Branch,53.0,Retired,23.0,1.0,6115.63,309.0,1
+354.96,Debit,Fort Worth,Online,69.0,Doctor,96.0,1.0,6712.94,309.0,2
+224.22,Debit,Fresno,Branch,53.0,Doctor,37.0,1.0,8400.87,309.0,2
+737.1,Debit,Washington,ATM,60.0,Retired,92.0,1.0,4644.19,309.0,0
+557.26,Debit,San Jose,ATM,69.0,Doctor,53.0,1.0,5237.12,309.0,0
+27.439999999999998,Debit,Boston,ATM,62.0,Retired,164.0,1.0,5950.48,309.0,1
+80.38,Debit,Kansas City,Online,52.0,Doctor,116.0,1.0,9662.88,309.0,2
+26.100000000000023,Credit,Detroit,Branch,66.0,Doctor,115.0,1.0,5243.0,309.0,1
+845.14,Credit,Oklahoma City,Branch,73.0,Retired,183.0,1.0,1702.65,309.0,3
+758.77,Debit,San Antonio,ATM,60.0,Engineer,114.0,1.0,7231.47,309.0,0
+418.03,Debit,Austin,,58.0,Doctor,161.0,1.0,10721.29,309.0,1
+483.92,Debit,New York,ATM,70.0,Retired,115.0,1.0,3138.0,309.0,3
+36.629999999999995,Debit,Miami,ATM,75.0,Retired,261.0,1.0,7941.73,309.0,3
+87.85,Debit,Colorado Springs,Branch,49.0,Engineer,63.0,1.0,3753.24,309.0,1
+705.34,Debit,Washington,Online,59.0,Doctor,124.0,1.0,5003.22,309.0,0
+116.88999999999999,Debit,Columbus,Online,71.0,Retired,226.0,1.0,4880.31,309.0,1
+106.41,Debit,Los Angeles,Branch,57.0,Retired,87.0,1.0,1310.38,309.0,2
+584.98,Credit,Chicago,Branch,55.0,Retired,121.0,1.0,6521.05,309.0,1
+79.20999999999998,Debit,Colorado Springs,Branch,56.0,Retired,140.0,1.0,1615.04,309.0,1
+335.7,Debit,El Paso,ATM,80.0,,57.0,1.0,6601.44,309.0,2
+135.43,Debit,San Jose,ATM,57.0,Retired,92.0,1.0,5315.83,309.0,0
+77.44,Debit,Washington,Branch,58.0,Retired,268.0,1.0,1950.63,309.0,0
+259.49,Debit,Austin,Online,72.0,Retired,292.0,1.0,7320.61,309.0,1
+726.26,Debit,Omaha,Online,57.0,Retired,147.0,1.0,2150.38,309.0,3
+568.68,Debit,Houston,ATM,72.0,Retired,101.0,1.0,2940.04,309.0,2
+77.57,Debit,Atlanta,Online,49.0,,225.0,1.0,12801.93,309.0,1
+14.160000000000025,Credit,Oklahoma City,Branch,74.0,Retired,290.0,1.0,5399.76,309.0,3
+27.639999999999986,Debit,New York,Online,54.0,Engineer,23.0,1.0,7498.51,309.0,3
+431.22,Credit,Austin,Branch,73.0,Retired,129.0,1.0,6505.98,309.0,1
+178.55,Debit,Houston,Branch,55.0,Engineer,67.0,1.0,7568.4,309.0,2
+347.25,Debit,Indianapolis,ATM,69.0,Doctor,250.0,1.0,7273.55,309.0,2
+249.56,Debit,New York,Branch,76.0,Retired,246.0,1.0,4444.95,309.0,3
+17.430000000000007,Debit,Albuquerque,ATM,56.0,Doctor,33.0,1.0,10658.88,309.0,1
+331.98,Debit,Denver,ATM,74.0,Retired,12.0,1.0,7600.99,309.0,1
+199.53999999999996,Debit,Portland,Online,56.0,Engineer,268.0,1.0,9603.73,309.0,3
+212.97,Debit,Atlanta,Online,59.0,Engineer,178.0,1.0,4180.4,309.0,1
+98.48000000000002,Debit,Miami,Branch,47.0,Engineer,12.0,1.0,9538.92,309.0,3
+130.54,Debit,Atlanta,ATM,64.0,Doctor,94.0,1.0,11204.62,309.0,1
+8.810000000000002,Debit,Dallas,Online,57.0,Doctor,165.0,1.0,13523.65,309.0,1
+885.33,Credit,Raleigh,ATM,47.0,Engineer,59.0,1.0,7764.16,309.0,0
+357.72,Debit,Miami,ATM,53.0,Retired,25.0,1.0,7659.5,309.0,3
+72.81999999999996,Debit,Houston,Online,68.0,Doctor,127.0,1.0,6911.62,309.0,2
+38.14999999999998,Credit,Oklahoma City,Online,72.0,Retired,129.0,1.0,1425.4700000000003,309.0,3
+639.57,Debit,Philadelphia,Branch,60.0,Doctor,43.000000000000014,1.0,11726.47,309.0,3
+776.21,Credit,Raleigh,Online,78.0,Retired,99.0,1.0,4895.87,309.0,0
+188.61,Debit,Boston,Online,67.0,Retired,26.0,1.0,7167.57,309.0,1
+675.3700000000001,Credit,Jacksonville,Online,56.0,Retired,31.0,1.0,4704.91,309.0,2
+94.81999999999996,Credit,Columbus,Branch,67.0,Retired,56.0,1.0,1267.7200000000003,309.0,1
+425.18,Credit,Fresno,Online,59.0,Engineer,135.0,1.0,5790.55,309.0,2
+50.28,Debit,Oklahoma City,Branch,60.0,Engineer,65.0,1.0,5729.1,309.0,3
+156.86,Debit,Charlotte,ATM,51.0,Doctor,102.0,1.0,14453.35,309.0,1
+308.62,Credit,Sacramento,Branch,59.0,Engineer,101.0,1.0,9148.08,309.0,0
+506.81,Debit,Milwaukee,ATM,59.0,Engineer,41.0,1.0,2757.23,309.0,3
+796.3,Debit,Austin,Branch,67.0,Retired,64.0,1.0,1498.79,309.0,1
+351.38,Debit,New York,Branch,64.0,Retired,21.0,1.0,7606.63,309.0,3
+11.45999999999998,Credit,Austin,Branch,75.0,Retired,64.0,1.0,7258.33,309.0,1
+63.75999999999999,Debit,San Antonio,ATM,69.0,Retired,100.0,1.0,4980.26,309.0,0
+446.83,Credit,Miami,Branch,55.0,Retired,143.0,1.0,1623.5,309.0,3
+81.11000000000001,Debit,Charlotte,Online,48.0,Engineer,110.0,1.0,2051.37,309.0,1
+170.96,Debit,Washington,Branch,64.0,Doctor,69.0,1.0,13374.89,309.0,0
+325.03,Debit,Jacksonville,Branch,60.0,Doctor,106.0,1.0,13521.76,309.0,2
+125.82999999999998,Debit,Los Angeles,,57.0,Retired,138.0,1.0,6109.86,309.0,2
+359.51,Debit,Charlotte,,79.0,Retired,157.0,1.0,7153.72,309.0,1
+720.46,Debit,Tucson,Branch,54.0,Retired,44.0,1.0,3101.54,309.0,0
+291.46,Debit,Miami,ATM,57.0,Retired,135.0,1.0,7142.53,309.0,3
+45.900000000000006,Debit,Columbus,Branch,56.0,Engineer,264.0,1.0,5698.25,309.0,1
+292.38,,Baltimore,ATM,68.0,Doctor,224.0,1.0,5803.89,309.0,1
+25.29000000000002,Debit,Miami,Online,50.0,,125.0,1.0,5374.69,309.0,3
+2.509999999999991,Debit,Baltimore,Online,63.0,Retired,32.0,1.0,4891.56,309.0,1
+22.620000000000005,Debit,Virginia Beach,ATM,64.0,Doctor,102.0,1.0,7682.0,309.0,0
+126.82999999999998,Debit,Austin,Branch,57.0,Retired,39.0,1.0,6100.98,309.0,1
+46.599999999999994,Debit,Detroit,Online,55.0,Doctor,68.0,1.0,1562.9,309.0,1
+243.8,Debit,San Francisco,Branch,57.0,Doctor,48.0,1.0,13732.81,309.0,0
+231.51,Credit,Oklahoma City,Branch,60.0,Retired,96.0,1.0,5790.7,309.0,3
+762.74,Debit,Los Angeles,ATM,64.0,Doctor,244.0,1.0,207.10000000000036,309.0,2
+34.02999999999997,Debit,Los Angeles,Branch,57.0,Engineer,38.0,1.0,3077.2,309.0,2
+101.50999999999999,Credit,Tucson,Online,46.0,Engineer,199.0,1.0,3052.47,309.0,0
+257.6,Credit,Fort Worth,Online,59.0,Retired,293.0,1.0,7950.74,309.0,2
+333.39,Debit,Philadelphia,ATM,68.0,Doctor,35.0,1.0,10628.59,309.0,3
+10.300000000000011,Debit,Fresno,ATM,47.0,Engineer,197.0,1.0,7801.32,309.0,2
+98.94999999999999,Debit,Mesa,Branch,75.0,Retired,73.0,1.0,5670.82,309.0,3
+18.139999999999986,Credit,Milwaukee,ATM,58.0,Retired,48.0,1.0,6020.85,309.0,3
+215.13,Debit,Charlotte,Online,46.0,Engineer,114.0,1.0,3956.69,309.0,1
+218.57,Credit,Memphis,Branch,62.0,Doctor,102.0,1.0,13869.86,309.0,2
+440.43,Debit,Colorado Springs,Branch,78.0,Retired,23.0,1.0,5123.24,309.0,1
+1.9800000000000182,Debit,Seattle,ATM,66.0,Doctor,170.0,1.0,11619.1,309.0,0
+519.62,Credit,Washington,Online,71.0,Retired,40.0,1.0,4159.33,309.0,0
+738.68,Debit,Chicago,Online,50.0,Doctor,124.0,1.0,14352.33,309.0,1
+151.14,Debit,Memphis,Online,64.0,Retired,38.0,1.0,2156.54,309.0,2
+75.76999999999998,Debit,Charlotte,Branch,51.0,Engineer,148.0,1.0,8361.7,309.0,1
+5.2900000000000205,Debit,Indianapolis,Online,52.0,Doctor,276.0,1.0,11263.89,309.0,2
+97.63,Credit,Milwaukee,Online,48.0,Doctor,127.0,1.0,12467.31,309.0,3
+734.86,Credit,Boston,Branch,48.0,Engineer,290.0,1.0,6242.03,309.0,1
+202.49,Credit,Virginia Beach,ATM,48.0,Engineer,69.0,1.0,7447.1,309.0,0
+481.53,Debit,Atlanta,Branch,58.0,Retired,277.0,1.0,6142.54,309.0,1
+275.59,Credit,Philadelphia,Branch,53.0,Retired,238.0,1.0,6313.22,309.0,3
+207.2,Debit,Columbus,Online,60.0,Engineer,133.0,1.0,8092.94,309.0,1
+182.42,Debit,Kansas City,Branch,51.0,Retired,137.0,1.0,3051.29,309.0,2
+222.96,Credit,Fresno,ATM,65.0,Doctor,150.0,1.0,7370.41,309.0,2
+79.76999999999998,Debit,San Francisco,ATM,68.0,Retired,167.0,1.0,5010.31,309.0,0
+431.08,Debit,Albuquerque,Branch,45.0,Retired,25.0,1.0,6760.22,309.0,1
+592.24,Debit,Tucson,ATM,52.0,Doctor,140.0,1.0,9817.05,309.0,0
+200.19,Credit,San Antonio,Branch,52.0,Retired,108.0,1.0,4389.96,309.0,0
+297.5,Credit,Kansas City,Branch,73.0,Retired,80.0,1.0,6768.14,309.0,2
+345.86,,Omaha,ATM,51.0,Retired,145.0,1.0,1504.6400000000003,309.0,3
+343.88,Debit,Nashville,Online,63.0,Retired,97.0,1.0,6486.18,309.0,3
+354.91,Debit,Boston,ATM,74.0,Retired,191.0,1.0,3872.55,309.0,1
+53.52000000000001,Debit,San Diego,Branch,49.0,Engineer,55.0,1.0,2227.49,309.0,0
+498.59,Debit,Philadelphia,Online,45.0,Retired,138.0,1.0,2619.46,309.0,3
+255.32,Debit,Baltimore,ATM,80.0,Retired,27.0,1.0,6290.62,309.0,1
+230.51,Credit,Memphis,Branch,51.0,Engineer,56.0,1.0,9522.37,309.0,2
+237.74,Debit,Tucson,ATM,61.0,Doctor,152.0,1.0,11795.12,309.0,0
+512.76,Debit,Fresno,ATM,52.0,Doctor,26.0,1.0,5121.36,309.0,2
+151.37,Debit,Baltimore,ATM,54.0,Engineer,53.0,1.0,8356.08,309.0,1
+444.47,Debit,San Jose,Online,57.0,Retired,61.00000000000001,1.0,6062.94,309.0,0
+332.15,Debit,Dallas,ATM,59.0,Doctor,105.0,1.0,9749.46,309.0,1
+68.68,Debit,Sacramento,,49.0,Engineer,141.0,1.0,4718.51,309.0,0
+168.34,Debit,Phoenix,ATM,64.0,Retired,240.0,1.0,7483.01,309.0,3
+474.77,Debit,Boston,Online,46.0,Engineer,284.0,1.0,8494.53,309.0,1
+435.08,Debit,San Francisco,Online,55.0,Engineer,78.0,1.0,2103.41,309.0,0
+23.139999999999986,Credit,Mesa,Online,47.0,Doctor,93.0,1.0,10536.54,309.0,3
+21.20999999999998,Debit,Nashville,Online,55.0,Engineer,37.0,1.0,9575.42,309.0,3
+423.53,Credit,Kansas City,Branch,50.0,Doctor,81.0,1.0,5453.4,309.0,2
+275.98,Credit,Washington,Online,72.0,Retired,67.0,1.0,6151.05,309.0,0
+220.52,Debit,Seattle,ATM,57.0,Retired,152.0,1.0,1793.0900000000001,309.0,0
+57.91,Credit,Sacramento,Branch,58.0,Engineer,97.0,1.0,3641.06,309.0,0
+228.4,Debit,Omaha,ATM,67.0,Doctor,116.0,1.0,9598.43,309.0,3
+67.17000000000002,Debit,Seattle,Online,63.0,Doctor,48.0,1.0,14410.44,309.0,0
+284.89,Debit,Atlanta,Online,53.0,Doctor,115.0,1.0,9738.6,309.0,1
+58.849999999999994,Credit,Milwaukee,Online,71.0,Retired,115.0,1.0,1789.8000000000002,309.0,3
+178.26,Debit,Oklahoma City,ATM,59.0,Retired,59.0,1.0,1137.1299999999997,309.0,3
+237.0,Debit,Tucson,Online,49.0,Doctor,115.0,1.0,14021.4,309.0,0
+36.25,Debit,Tucson,Branch,52.0,Doctor,76.0,1.0,193.0600000000004,309.0,0
+207.47,Debit,Miami,ATM,53.0,Doctor,12.0,1.0,1688.9,309.0,3
+307.89,Credit,Nashville,Online,62.0,Retired,90.0,1.0,2637.55,309.0,3
+236.57,Debit,Sacramento,ATM,79.0,Retired,112.0,1.0,3488.77,309.0,0
+364.13,Debit,Fort Worth,ATM,63.0,Doctor,61.00000000000001,1.0,8198.0,309.0,2
+638.24,Debit,Phoenix,Branch,48.0,Engineer,64.0,1.0,5695.78,309.0,3
+171.16,Debit,New York,Online,51.0,Retired,42.0,1.0,6126.5,309.0,3
+25.769999999999982,Debit,Memphis,Online,68.0,Retired,18.0,1.0,4331.54,309.0,2
+311.28,Debit,Atlanta,Branch,49.0,Doctor,198.0,1.0,135.96000000000004,309.0,1
+85.03,Debit,San Diego,ATM,51.0,Retired,48.0,1.0,4597.57,309.0,0
+307.75,Debit,Detroit,Branch,64.0,Doctor,63.0,1.0,1061.58,309.0,1
+372.08,Debit,Houston,Branch,66.0,Doctor,63.0,1.0,13330.74,309.0,2
+110.4,Credit,San Diego,ATM,56.0,Doctor,62.0,1.0,8639.36,309.0,0
+251.8,Debit,Mesa,ATM,62.0,Doctor,102.0,1.0,11796.66,309.0,3
+334.07,Debit,New York,Branch,59.0,Engineer,200.0,1.0,7306.79,309.0,3
+141.37,Debit,Denver,Online,46.0,Engineer,77.0,1.0,1019.7700000000004,309.0,1
+211.7,Credit,Chicago,Online,50.0,Doctor,205.0,1.0,12272.78,309.0,1
+308.23,Debit,Las Vegas,ATM,60.0,Retired,23.0,1.0,4150.63,309.0,2
+675.49,Debit,Charlotte,ATM,61.0,Retired,159.0,1.0,1893.0,309.0,1
+301.73,Debit,Tucson,Online,67.0,Doctor,163.0,1.0,990.7399999999998,309.0,0
+294.61,Debit,Omaha,Branch,60.0,Retired,74.0,1.0,7375.59,309.0,3
+106.43000000000004,Credit,Phoenix,ATM,52.0,Engineer,164.0,1.0,9403.12,309.0,3
+209.09,Debit,Virginia Beach,ATM,48.0,Doctor,203.0,1.0,9100.81,309.0,0
+521.81,Debit,Virginia Beach,ATM,47.0,Engineer,34.0,1.0,4750.96,309.0,0
+294.77,Debit,Philadelphia,Online,77.0,Retired,101.0,1.0,2272.17,309.0,3
+162.59,Debit,Indianapolis,Branch,64.0,Retired,19.0,1.0,7104.83,309.0,2
+56.84,Debit,Raleigh,ATM,45.0,Engineer,185.0,1.0,7977.78,309.0,0
+135.94,Debit,Houston,Branch,71.0,Retired,258.0,1.0,4710.21,309.0,2
+124.05000000000001,Credit,Albuquerque,Branch,61.0,Doctor,220.0,1.0,7009.54,309.0,1
+193.16,Debit,Charlotte,ATM,64.0,Retired,109.0,1.0,2304.56,309.0,1
+541.52,Credit,Indianapolis,Branch,48.0,Engineer,161.0,1.0,6087.24,309.0,2
+20.170000000000016,Debit,San Antonio,ATM,77.0,Retired,86.0,1.0,3869.37,309.0,0
+273.24,Debit,Fresno,Branch,51.0,Retired,173.0,1.0,2202.21,309.0,2
+663.45,Debit,Albuquerque,ATM,67.0,Retired,147.0,1.0,5897.29,309.0,1
+343.86,Debit,Charlotte,Branch,57.0,Engineer,70.0,1.0,3278.65,309.0,1
+75.43,Debit,Fresno,ATM,77.0,Retired,266.0,1.0,1441.8599999999997,309.0,2
+14.100000000000023,Debit,Louisville,Branch,45.0,Engineer,73.0,1.0,6949.21,309.0,2
+289.01,Debit,Miami,Online,66.0,Retired,96.0,1.0,4226.26,309.0,3
+97.73000000000002,Debit,Sacramento,Branch,69.0,Doctor,156.0,1.0,7885.21,309.0,0
+27.610000000000014,Credit,Fort Worth,ATM,54.0,Retired,26.0,1.0,3679.64,309.0,2
+284.17,Debit,Memphis,ATM,51.0,Retired,189.0,1.0,3479.56,309.0,2
+584.51,Debit,Denver,ATM,74.0,Retired,76.0,1.0,3254.56,309.0,1
+134.55,Debit,San Jose,Online,59.0,Doctor,165.0,1.0,14852.42,309.0,0
+427.83,Debit,Phoenix,ATM,47.0,Engineer,29.000000000000014,1.0,3293.06,309.0,3
+393.68,Debit,San Diego,ATM,55.0,Doctor,141.0,1.0,10135.88,309.0,0
+239.85,Debit,Tucson,ATM,70.0,Retired,50.0,1.0,1477.63,309.0,0
+459.29,Credit,Kansas City,Online,64.0,Retired,109.0,1.0,1006.1199999999999,309.0,2
+344.87,Debit,Houston,Branch,58.0,Retired,25.0,1.0,7447.44,309.0,2
+277.02,Credit,Denver,ATM,46.0,Doctor,227.0,1.0,8586.38,309.0,1
+13.019999999999982,Debit,Charlotte,Branch,51.0,Doctor,42.0,1.0,6076.45,309.0,1
+602.8,Debit,Baltimore,Branch,60.0,Retired,173.0,1.0,7417.69,309.0,1
+64.12,Credit,Indianapolis,Branch,57.0,Doctor,222.0,1.0,1029.0900000000006,309.0,2
+301.39,Credit,Denver,Online,47.0,Doctor,104.0,1.0,10548.58,309.0,1
+136.31,Debit,Nashville,Online,74.0,Retired,65.0,1.0,4384.95,309.0,3
+138.54,Credit,Austin,Branch,60.0,Engineer,93.0,1.0,8274.77,309.0,1
+131.69,Credit,Denver,Branch,53.0,Engineer,59.0,1.0,2958.43,309.0,1
+68.49000000000001,Debit,Nashville,Online,67.0,Retired,49.0,1.0,6683.31,309.0,3
+470.62,Debit,Tucson,Branch,57.0,Doctor,127.0,1.0,12470.62,309.0,0
+90.94,Credit,Colorado Springs,ATM,63.0,Retired,56.0,1.0,3896.08,309.0,1
+206.25,Debit,Baltimore,ATM,74.0,Retired,56.0,1.0,3651.07,309.0,1
+116.75999999999999,Debit,Philadelphia,ATM,51.0,Engineer,212.0,1.0,4480.43,309.0,3
+91.5,Debit,Omaha,ATM,47.0,Doctor,77.0,1.0,667.6599999999999,309.0,3
+414.49,Credit,Phoenix,Online,58.0,Doctor,108.0,1.0,12709.58,309.0,3
+28.379999999999995,Debit,Tucson,Branch,45.0,Doctor,260.0,1.0,8892.62,309.0,0
+456.05,Debit,Detroit,Branch,68.0,Doctor,20.0,1.0,11729.51,309.0,1
+54.84,Debit,Kansas City,Online,52.0,Retired,124.0,1.0,3495.51,309.0,2
+29.920000000000016,Credit,Denver,Online,68.0,Doctor,63.0,1.0,7855.01,309.0,1
+14.339999999999975,Credit,Memphis,Online,67.0,Retired,24.0,1.0,7932.51,309.0,2
+468.32,Debit,Fresno,Online,69.0,Retired,152.0,1.0,4710.04,309.0,2
+83.59999999999997,Debit,San Jose,ATM,47.0,Doctor,192.0,1.0,13899.24,309.0,0
+331.22,Credit,Oklahoma City,Branch,61.0,Doctor,161.0,1.0,12613.25,309.0,3
+230.3,Debit,Colorado Springs,Online,46.0,Engineer,24.0,1.0,8356.88,309.0,1
+305.92,Debit,El Paso,ATM,72.0,Retired,88.0,1.0,1445.4700000000003,309.0,2
+61.620000000000005,Debit,Miami,Online,57.0,Doctor,19.0,1.0,8365.37,309.0,3
+538.13,Debit,,ATM,62.0,Retired,165.0,1.0,5008.59,309.0,0
+86.35,Credit,Indianapolis,Branch,52.0,Retired,24.0,1.0,1550.48,309.0,2
+337.99,Debit,Colorado Springs,ATM,70.0,Doctor,115.0,1.0,9038.63,309.0,1
+213.33,Debit,Omaha,ATM,52.0,Retired,161.0,1.0,5400.44,309.0,3
+100.13,Debit,Denver,Branch,45.0,Doctor,168.0,1.0,5209.16,309.0,1
+883.92,Credit,Tucson,Online,53.0,Retired,129.0,1.0,2342.64,309.0,0
+768.94,Debit,Indianapolis,Branch,64.0,Retired,53.0,1.0,6860.18,309.0,2
+263.34,Debit,Denver,ATM,64.0,Retired,55.0,1.0,2411.02,309.0,1
+152.0,Debit,Albuquerque,ATM,51.0,Engineer,63.0,1.0,7531.43,309.0,1
+246.41,Debit,Detroit,ATM,54.0,Retired,23.0,1.0,1431.6,309.0,1
+261.45,Credit,Oklahoma City,Online,50.0,Engineer,96.0,1.0,6735.74,309.0,3
+99.98000000000002,Credit,Washington,Online,73.0,Retired,152.0,1.0,3037.97,309.0,0
+204.63,Debit,Las Vegas,Online,52.0,Engineer,92.0,1.0,9199.52,309.0,2
+421.56,Debit,San Jose,Online,53.0,Engineer,144.0,1.0,8037.87,309.0,0
+18.100000000000023,Debit,Louisville,ATM,57.0,Retired,66.0,1.0,6474.34,309.0,2
+408.62,Credit,Fort Worth,Online,48.0,Engineer,159.0,1.0,2498.48,309.0,2
+162.1,Debit,Baltimore,Branch,64.0,Doctor,221.0,1.0,9578.74,309.0,1
+165.31,Debit,Boston,ATM,49.0,Doctor,27.999999999999986,1.0,7346.66,309.0,1
+433.9,Debit,,Online,65.0,Doctor,37.0,1.0,9013.1,309.0,0
+271.22,Credit,Louisville,ATM,45.0,Doctor,87.0,1.0,6863.02,309.0,2
+307.68,Credit,Detroit,Online,75.0,Retired,162.0,1.0,2052.84,309.0,1
+43.099999999999994,Debit,Denver,Branch,45.0,Student,102.0,1.0,6944.9,309.0,1
+325.6,Debit,Dallas,ATM,69.0,Doctor,88.0,1.0,13777.1,309.0,1
+235.83,Credit,Memphis,Online,53.0,Engineer,169.0,1.0,4120.75,309.0,2
+123.38,Debit,Sacramento,Online,59.0,Doctor,40.0,1.0,13542.41,309.0,0
+92.24000000000001,Debit,Philadelphia,Branch,60.0,Engineer,93.0,1.0,6937.48,309.0,3
+251.54,Debit,Tucson,Branch,48.0,Doctor,177.0,1.0,254.75,309.0,0
+28.629999999999995,Debit,San Diego,Branch,56.0,Retired,146.0,1.0,3382.91,309.0,0
+12.180000000000007,Debit,New York,Branch,76.0,Retired,77.0,1.0,4909.24,309.0,3
